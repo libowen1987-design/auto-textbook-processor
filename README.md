@@ -1,6 +1,6 @@
 # 🔬 Auto-Textbook-Processor & Electromagnetism Notes
 
-> **27本电磁学经典教材的 Python 复现 · 1,200+ 张科学图表 · 350+ 份可运行代码**
+> **27本电磁学经典教材的 Python 复现 · 电力电子学慕课数字化笔记 · 1,200+ 张科学图表 · 350+ 份可运行代码**
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -23,9 +23,10 @@
 本项目是本人历时多年积累的**电磁场与微波技术**学习资源库，包含：
 
 - 📚 **27本电磁学经典教材**的系统性学习笔记（Markdown + LaTeX 公式）
-- 💻 **350+ 个可运行的 Python 仿真程序**（覆盖传输线、天线、FDTD、FEM、散射等）
+- ⚡ **电力电子学第二条学习轨道**（`study_notes/pe_power_electronics_course/`）：依据哈工大/华中科大慕课大纲与王兆安《电力电子技术》等公开书目整理，公式自主推导、代码自主编写
+- 💻 **350+ 个可运行的 Python 仿真程序**（覆盖传输线、天线、FDTD、FEM、散射、电力电子拓扑等）
 - 📊 **1,200+ 张科学图表**（由代码生成，非扫描件，展示电磁场分布、频响特性、史密斯圆图等）
-- ⚡ **OpenClaw 工作流技能**（`textbook-digitizer.skill`）用于自动化教材数字化
+- 🤖 **多平台教材数字化技能**（`skills/textbook-digitizer/`）：平台中立的六阶段流水线，面向 OpenClaw / Claude Code / 飞书 Aily 等任意 AI agent 平台（OpenClaw 适配保留于 `openclaw_skills/`）
 
 ### 覆盖的主要教材
 
@@ -37,6 +38,7 @@
 | 计算电磁学 | Taflove《Computational Electrodynamics》, Jin《The Finite Element Method》 |
 | 微波技术 | 梁昌洪《简明微波》, 廖承恩《微波技术基础》 |
 | 经典电动力学 | Landau《Electrodynamics of Continuous Media》, 郭硕鸿《电动力学》 |
+| **电力电子学** | 王兆安《电力电子技术》（哈工大慕课体系）, 陈坚《电力电子学》（华中科大慕课体系）, Kassakian《Principles of Power Electronics》（MIT OCW） |
 
 ---
 
@@ -49,16 +51,26 @@ auto-textbook-processor/
 ├── README.md                      # 本文件
 ├── LICENSE                        # MIT License
 │
-├── openclaw_skills/               # OpenClaw AI 工作流技能
-│   ├── SKILL.md                   # 教材数字化流水线定义
+├── skills/                        # 多平台教材数字化技能（规范版）
+│   └── textbook-digitizer/
+│       ├── SKILL.md               # 平台中立的六阶段流水线定义
+│       └── references/            # OCR/模板/审计参考
+│
+├── openclaw_skills/               # OpenClaw 适配（向后兼容入口）
+│   ├── SKILL.md                   # 指向规范版的适配说明
 │   ├── textbook-digitizer.skill   # 触发器配置
 │   └── references/                # OCR/模板/审计参考
 │
-├── study_notes/                   # 全部27本教材（按书名分目录）
-│   └── {book_name}/
-│       ├── notes/                 .md 中英双语笔记
-│       ├── code/                  .py 例题复现代码
-│       └── figures/               .png 科学图表（本地，未推送GitHub）
+├── study_notes/                   # 全部教材（按书名/课程分目录）
+│   ├── {book_name}/               # 27本电磁学教材
+│   │   ├── notes/                 .md 中英双语笔记
+│   │   ├── code/                  .py 例题复现代码
+│   │   └── figures/               .png 科学图表（本地，未推送GitHub）
+│   └── pe_power_electronics_course/   # 电力电子学慕课轨道（2026-11 起）
+│       ├── README.md              学习计划与参考来源
+│       ├── notes/                 PE_ch01–05 章节笔记（Markdown+LaTeX）
+│       ├── code/                  每章复现代码（已运行验证）
+│       └── figures/               .svg 图表（代码可再生成）
 │
 ├── assets/                        # 项目资产
 │   ├── sponsor_alipay_qr.png      # 支付宝赞赏码
@@ -88,6 +100,9 @@ python study_notes/balanis/code/balanisch06_examples.py
 
 # FDTD 电磁场传播可视化
 python study_notes/taflove/code/taflove_fdtd_1d.py
+
+# 电力电子：单相全控桥 α 扫描 + 三相整流 + 电容滤波谐波谱
+python study_notes/pe_power_electronics_course/code/pe_ch02_rectifier.py
 ```
 
 ### 生成图表
@@ -103,11 +118,11 @@ python study_notes/pozar/code/pozarch04_examples.py
 
 | 指标 | 数量 |
 |------|:----:|
-| 覆盖教材 | **27 本** |
+| 覆盖教材 | **27 本（电磁学）+ 电力电子学慕课轨道** |
 | Python 代码文件 | **350+ 个** |
 | 生成图表 | **1,200+ 张** |
-| 覆盖章节 | **342 章节**  
-| OpenClaw Skill | **1 个** |
+| 覆盖章节 | **342 章节（电磁学）+ 5 章（电力电子，持续更新）** |
+| 教材数字化技能 | **1 个（多平台版 + OpenClaw 适配）** |
 
 ---
 
@@ -142,6 +157,7 @@ python study_notes/pozar/code/pozarch04_examples.py
 
 ## 🙏 致谢
 
-- **教材作者们**：感谢所有电磁学教材作者的卓越工作
+- **教材作者们**：感谢所有电磁学与电力电子学教材作者的卓越工作
+- **公开课程资源**：中国大学MOOC（哈工大/华中科大电力电子课程）、MIT OpenCourseWare
 - **开源社区**：感谢 `numpy`、`scipy`、`matplotlib`、`scikit-rf` 等项目的维护者
-- **OpenClaw**：感谢提供 AI Agent 框架支持
+- **AI Agent 平台**：textbook-digitizer 技能已升级为多平台版本（OpenClaw / Claude Code / 飞书 Aily 等），感谢各平台提供的 agent 运行环境
