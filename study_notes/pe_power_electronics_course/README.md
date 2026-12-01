@@ -12,7 +12,8 @@ pe_power_electronics_course/
 │   ├── PE_ch02_rectifier.md        整流电路（不控/相控/有源逆变）
 │   ├── PE_ch03_inverter.md         逆变电路（电压型/三相/SPWM）
 │   ├── PE_ch04_dcdc.md             DC-DC 斩波（基本族+隔离族）
-│   └── PE_ch05_acac.md             AC-AC 变换（调压/周波变流器）
+│   ├── PE_ch05_acac.md             AC-AC 变换（调压/周波变流器）
+│   └── PE_ch06_pwm_softswitch.md   PWM 控制技术与软开关/谐振变换器
 ├── code/              # 复现代码（每章对应，已运行验证）
 │   └── pe_ch0X_*.py
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
@@ -34,7 +35,7 @@ python notes/../code/pe_ch02_rectifier.py   # 任意一章，输出到 ../figure
 | 03 | 逆变电路（三相方波 0.78Ud、SPWM 线性调压、单极性倍频） | ✅ |
 | 04 | DC-DC 斩波（Buck/Boost/Buck-Boost/反激/正激/全桥，CCM/DCM 边界） | ✅ |
 | 05 | AC-AC 变换（交流调压、调功、周波变流器 f_o≤f_1/3） | ✅ |
-| 06 | PWM 控制技术与软开关/谐振变换器 | 🟡 进行中 |
+| 06 | PWM 控制技术与软开关/谐振变换器（利用率0.866→1.0、滞环跟踪、ZVS/ZCS、PSFB） | ✅ |
 | 07 | 驱动、保护、缓冲电路、磁性元件设计 | ⬜ |
 | 08 | 应用专题（开关电源/电机驱动/新能源/工程机械电动化） | ⬜ |
 
@@ -48,5 +49,6 @@ python notes/../code/pe_ch02_rectifier.py   # 任意一章，输出到 ../figure
 - 哈尔滨工业大学《电力电子技术》中国大学MOOC（王兆安体系，第18次开课）
 - 华中科技大学《电力电子学》中国大学MOOC（陈坚《电力电子学》第3版体系）
 - MIT OCW 6.334 / 6.622 Power Electronics（Kassakian《Principles of Power Electronics》）
-- 王兆安、刘进军《电力电子技术》第5版，机械工业出版社
+- 刘进军、王兆安《电力电子技术》第6版，机械工业出版社 2022（第7章 PWM 控制技术 / 第8章 软开关技术）
 - Erickson & Maksimovic《Fundamentals of Power Electronics》
+
