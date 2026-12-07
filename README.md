@@ -1,1 +1,173 @@
-IyDwn5SsIEF1dG8tVGV4dGJvb2stUHJvY2Vzc29yICYgRWxlY3Ryb21hZ25ldGlzbSBOb3RlcwoKPiAqKjI35pys55S156OB5a2m57uP5YW45pWZ5p2Q55qEIFB5dGhvbiDlpI3njrAgwrcg55S15Yqb55S15a2Q5a2m5oWV6K++5pWw5a2X5YyW56yU6K6wIMK3IDEsMjAwKyDlvKDnp5Hlrablm77ooaggwrcgMzUwKyDku73lj6/ov5DooYzku6PnoIEqKgoKWyFbUHl0aG9uXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1B5dGhvbi0zLjEwKy1ibHVlLnN2ZyldKGh0dHBzOi8vd3d3LnB5dGhvbi5vcmcvKQpbIVtMaWNlbnNlOiBNSVRdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvTGljZW5zZS1NSVQtZ3JlZW4uc3ZnKV0oTElDRU5TRSkKWyFbR2l0SHViIFN0YXJzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2dpdGh1Yi9zdGFycy95b3VydXNlcm5hbWUvYXV0by10ZXh0Ym9vay1wcm9jZXNzb3Iuc3ZnP3N0eWxlPXNvY2lhbCldKGh0dHBzOi8vZ2l0aHViLmNvbS95b3VydXNlcm5hbWUvYXV0by10ZXh0Ym9vay1wcm9jZXNzb3Ivc3RhcmdhemVycykKCi0tLQoKIyMg4pqg77iPIOWFjei0o+WjsOaYju+8iOmHjeimge+8iQoKPiAqKuacrOmhueebruS4jeWMheWQq+S7u+S9leWPl+eJiOadg+S/neaKpOeahOWOn+eJiCBQREYg5oiW55S15a2Q5Lmm5paH5Lu244CCKioKPgo+IOaJgOacieWGheWuueWdh+S4uuS4quS6uuWtpuS5oOeslOiusOOAgeWfuuS6jueJqeeQhuWumuW+i+eahOWOn+WImyBQeXRob24g5Lu/55yf5Luj56CB44CB5Lul5Y+K5LuO5YWs5byA5YWs5byP5o6o5a+855Sf5oiQ55qE56eR5a2m5Zu+6KGo77yM5bGe5LqO5ZCI55CG5L2/55So77yIRmFpciBVc2XvvInjgIIKPgo+IOacrOmhueebruS7heWMheWQq+S4quS6uuWvueWfuuacrOeUteejgeWtpueQhuiuuueahOeQhuino+S4juS7o+eggeWunueOsO+8jOS4jeWvueS7u+S9leaVmeadkOWGheWuueS4u+W8oOeJiOadg+OAguWmgumcgOWOn+S5puivt+mAmui/h+ato+inhOa4oOmBkyoq6LSt5Lmw5pSv5oyB5q2j54mIKirjgIIKCi0tLQoKIyMg8J+TliDpobnnm67nroDku4sKCuacrOmhueebruaYr+acrOS6uuWOhuaXtuWkmuW5tOenr+e0r+eahCoq55S156OB5Zy65LiO5b6u5rOi5oqA5pyvKirlrabkuaDotYTmupDlupPvvIzljIXlkKvvvJoKCi0g8J+TmiAqKjI35pys55S156OB5a2m57uP5YW45pWZ5p2QKirnmoTns7vnu5/mgKflrabkuaDnrJTorrDvvIhNYXJrZG93biArIExhVGVYIOWFrOW8j++8iQotIOKaoSAqKueUteWKm+eUteWtkOWtpuesrOS6jOadoeWtpuS5oOi9qOmBkyoq77yIYHN0dWR5X25vdGVzL3BlX3Bvd2VyX2VsZWN0cm9uaWNzX2NvdXJzZS9g77yJ77ya5L6d5o2u5ZOI5bel5aSnL+WNjuS4reenkeWkp+aFleivvuWkp+e6suS4jueOi+WFhuWuieOAiueUteWKm+eUteWtkOaKgOacr+OAi+etieWFrOW8gOS5puebruaVtOeQhu+8jOWFrOW8j+iHquS4u+aOqOWvvOOAgeS7o+eggeiHquS4u+e8luWGmeOAgioq5YWoIDgg56ug5bey5LqOIDIwMjYtMTItMDMg5a6M5oiQKirvvIjlmajku7bihpLmlbTmtYHihpLpgIblj5jihpJEQy1EQ+KGkkFDLUFD4oaSUFdNL+i9r+W8gOWFs+KGkumpseWKqOS/neaKpOejgeS7tuKGkuW6lOeUqOS4k+mimO+8jOaUtuWumOeroOiBmueEpuW8gOWFs+eUtea6kC/nlLXmnLrpqbHliqgv5paw6IO95rqQL+W3peeoi+acuuaisOeUteWKqOWMlu+8iQotIPCfp7IgKirnlLXno4Hlrabnsr7or7vnrKzkuInmnaHlrabkuaDovajpgZMqKu+8iGBzdHVkeV9ub3Rlcy9lbV9lbGVjdHJvbWFnbmV0aWNzX2NvdXJzZS9g77yMMjAyNi0xMi0wNCDlkK/liqjvvInvvJrku44gUGF1bOOAikludHJvZHVjdGlvbiB0byBFbGVjdHJvbWFnbmV0aWMgQ29tcGF0aWJpbGl0eeOAi+eyvuivu+i1t+atpe+8iGNoMS00IOW3suWujOaIkO+8mkVNQyDpl67popjmoYbmnrYgKyDms5Xop4TpmZDlgLzkvZPns7sgKyDpopHln5/popHosLHliIbmnpAgKyDkvKDovpPnur/vvInvvIzlkI7nu63mjqjov5vlsY/olL0v5Liy5omw562J56ug77yM5YaN5omp5bGV6Iez5YW25L2Z55S156OB5a2m5Lmm55uu77yb5Lul5pys5LuT5bqT5ZCE5LmmIGBub3Rlcy9gIOWujOaVtOeyvua0l+eJiOS4uuW6leacrO+8jOaVsOWAvOmqjOivgeS7o+eggeiHquS4u+e8luWGmQotIPCfkrsgKiozNTArIOS4quWPr+i/kOihjOeahCBQeXRob24g5Lu/55yf56iL5bqPKirvvIjopobnm5bkvKDovpPnur/jgIHlpKnnur/jgIFGRFRE44CBRkVN44CB5pWj5bCE44CB55S15Yqb55S15a2Q5ouT5omR562J77yJCi0g8J+TiiAqKjEsMjAwKyDlvKDnp5Hlrablm77ooagqKu+8iOeUseS7o+eggeeUn+aIkO+8jOmdnuaJq+aPj+S7tu+8jOWxleekuueUteejgeWcuuWIhuW4g+OAgemikeWTjeeJueaAp+OAgeWPsuWvhuaWr+WchuWbvuetie+8iQotIPCfpJYgKirlpJrlubPlj7DmlZnmnZDmlbDlrZfljJbmioDog70qKu+8iGBza2lsbHMvdGV4dGJvb2stZGlnaXRpemVyL2DvvInvvJrlubPlj7DkuK3nq4vnmoTlha3pmLbmrrXmtYHmsLTnur/vvIzpnaLlkJEgT3BlbkNsYXcgLyBDbGF1ZGUgQ29kZSAvIOmjnuS5piBBaWx5IOetieS7u+aEjyBBSSBhZ2VudCDlubPlj7DvvIhPcGVuQ2xhdyDpgILphY3kv53nlZnkuo4gYG9wZW5jbGF3X3NraWxscy9g77yJCgojIyMg6KaG55uW55qE5Li76KaB5pWZ5p2QCgp8IOmihuWfnyB8IOS7o+ihqOS5puexjSB8CnwtLS0tLS18LS0tLS0tLS0tfAp8IOeUteejgeWcuueQhuiuuiB8IEdyaWZmaXRoc+OAikludHJvZHVjdGlvbiB0byBFbGVjdHJvZHluYW1pY3PjgIssIEphY2tzb27jgIpDbGFzc2ljYWwgRWxlY3Ryb2R5bmFtaWNz44CLIHwKfCDlvq7ms6Llt6XnqIsgfCBQb3phcuOAik1pY3Jvd2F2ZSBFbmdpbmVlcmluZ+OAiywgQ29sbGlu44CKRm91bmRhdGlvbnMgZm9yIE1pY3Jvd2F2ZSBFbmdpbmVlcmluZ+OAiyB8Cnwg5aSp57q/IHwgQmFsYW5pc+OAikFudGVubmEgVGhlb3J544CLLCBLcmF1c+OAikFudGVubmFz44CLIHwKfCDorqHnrpfnlLXno4HlraYgfCBUYWZsb3Zl44CKQ29tcHV0YXRpb25hbCBFbGVjdHJvZHluYW1pY3PjgIssIEppbuOAilRoZSBGaW5pdGUgRWxlbWVudCBNZXRob2TjgIsgfAp8IOW+ruazouaKgOacryB8IOaigeaYjOa0quOAiueugOaYjuW+ruazouOAiywg5buW5om/5oGp44CK5b6u5rOi5oqA5pyv5Z+656GA44CLIHwKfCDnu4/lhbjnlLXliqjlipvlraYgfCBMYW5kYXXjgIpFbGVjdHJvZHluYW1pY3Mgb2YgQ29udGludW91cyBNZWRpYeOAiywg6YOt56GV6bi/44CK55S15Yqo5Yqb5a2m44CLIHwKfCAqKueUteWKm+eUteWtkOWtpioqIHwg546L5YWG5a6J44CK55S15Yqb55S15a2Q5oqA5pyv44CL77yI5ZOI5bel5aSn5oWV6K++5L2T57O777yJLCDpmYjlnZrjgIrnlLXlipvnlLXlrZDlrabjgIvvvIjljY7kuK3np5HlpKfmhZXor77kvZPns7vvvIksIEthc3Nha2lhbuOAilByaW5jaXBsZXMgb2YgUG93ZXIgRWxlY3Ryb25pY3PjgIvvvIhNSVQgT0NX77yJIHwKCi0tLQoKIyMg8J+TgiDnm67lvZXnu5PmnoQKCmBgYAoKYXV0by10ZXh0Ym9vay1wcm9jZXNzb3IvCuKUnOKUgOKUgCAuZ2l0aWdub3JlICAgICAgICAgICAgICAgICAgICAgIyDov4fmu6Tljp/lp4tQREbnrYnniYjmnYPmnZDmlpkK4pSc4pSA4pSAIFJFQURNRS5tZCAgICAgICAgICAgICAgICAgICAgICAjIOacrOaWh+S7tgrilJzilIDilIAgTElDRU5TRSAgICAgICAgICAgICAgICAgICAgICAgICMgTUlUIExpY2Vuc2UK4pSCCuKUnOKUgOKUgCBza2lsbHMvICAgICAgICAgICAgICAgICAgICAgICAgIyDlpJrlubPlj7DmlZnmnZDmlbDlrZfljJbmioDog73vvIjop4TojIPniYjvvIkK4pSCICAg4pSU4pSA4pSAIHRleHRib29rLWRpZ2l0aXplci8K4pSCICAgICAgIOKUnOKUgOKUgCBTS0lMTC5tZCAgICAgICAgICAgICAgICMg5bmz5Y+w5Lit56uL55qE5YWt6Zi25q615rWB5rC057q/5a6a5LmJCuKUgiAgICAgICDilJTilIDilIAgcmVmZXJlbmNlcy8gICAgICAgICAgICAjIE9DUi/mqKHmnb8v5a6h6K6h5Y+C6ICDCuKUggrilJzilIDilIAgb3BlbmNsYXdfc2tpbGxzLyAgICAgICAgICAgICAgICMgT3BlbkNsYXcg6YCC6YWN77yI5ZCR5ZCO5YW85a655YWl5Y+j77yJCuKUgiAgIOKUnOKUgOKUgCBTS0lMTC5tZCAgICAgICAgICAgICAgICAgICAjIOaMh+WQkeinhOiMg+eJiOeahOmAgumFjeivtOaYjgrilIIgICDilJzilIDilIAgdGV4dGJvb2stZGlnaXRpemVyLnNraWxsICAgIyDop6blj5HlmajphY3nva4K4pSCICAg4pSU4pSA4pSAIHJlZmVyZW5jZXMvICAgICAgICAgICAgICAgICMgT0NSL+aooeadvy/lrqHorqHlj4LogIMK4pSCCuKUnOKUgOKUgCBzdHVkeV9ub3Rlcy8gICAgICAgICAgICAgICAgICAgIyDlhajpg6jmlZnmnZDvvIjmjInkuablkI0v6K++56iL5YiG55uu5b2V77yJCuKUgiAgIOKUnOKUgOKUgCB7Ym9va19uYW1lfS8gICAgICAgICAgICAgICAjIDI35pys55S156OB5a2m5pWZ5p2QCuKUgiAgIOKUgiAgIOKUnOKUgOKUgCBub3Rlcy8gICAgICAgICAgICAgICAgIC5tZCDkuK3oi7Hlj4zor63nrJTorrAK4pSCICAg4pSCICAg4pSc4pSA4pSAIGNvZGUvICAgICAgICAgICAgICAgICAgLnB5IOS+i+mimOWkjeeOsOS7o+eggQrilIIgICDilIIgICDilJTilIDilIAgZmlndXJlcy8gICAgICAgICAgICAgICAucG5nIOenkeWtpuWbvuihqO+8iOacrOWcsO+8jOacquaOqOmAgUdpdEh1Yu+8iQrilIIgICDilJzilIDilIAgcGVfcG93ZXJfZWxlY3Ryb25pY3NfY291cnNlLyAgICMg55S15Yqb55S15a2Q5a2m5oWV6K++6L2o6YGT77yIMjAyNi0xMSDotbfvvIzlhag456ug5a6M5oiQ77yJCuKUgiAgICAgICDilJzilIDilIAgUkVBRE1FLm1kICAgICAgICAgICAgICDlrabkuaDorqHliJLkuI7lj4LogIPmnaXmupAK4pSCICAgICAgIOKUnOKUgOKUgCBub3Rlcy8gICAgICAgICAgICAgICAgIFBFX2NoMDHigJMwOCDnq6DoioLnrJTorrDvvIhNYXJrZG93bitMYVRlWO+8jOWFqDjnq6DlrozmiJDvvIkK4pSCICAgICAgIOKUnOKUgOKUgCBjb2RlLyAgICAgICAgICAgICAgICAgIOavj+eroOWkjeeOsOS7o+egge+8iOW3sui/kOihjOmqjOivge+8iQrilIIgICAgICAg4pSU4pSA4pSAIGZpZ3VyZXMvICAgICAgICAgICAgICAgLnN2ZyDlm77ooajvvIjku6PnoIHlj6/lho3nlJ/miJDvvIkK4pSCICAg4pSU4pSA4pSAIGVtX2VsZWN0cm9tYWduZXRpY3NfY291cnNlLyAgICAjIOeUteejgeWtpueyvuivu+i9qOmBk++8iDIwMjYtMTItMDQg6LW377yM6L+b6KGM5Lit77yJCuKUgiAgICAgICDilJzilIDilIAgUkVBRE1FLm1kICAgICAgICAgICAgICDnsr7or7vorqHliJLvvIhQYXVsIEVNQyDotbfmraXvvInkuI7otKjph4/moIflh4YK4pSCICAgICAgIOKUnOKUgOKUgCBub3Rlcy8gICAgICAgICAgICAgICAgIEVNX3BhdWxfY2gwMS0wNOKApiDnsr7or7vnrJTorrAK4pSCICAgICAgIOKUnOKUgOKUgCBjb2RlLyAgICAgICAgICAgICAgICAgIOaVsOWAvOmqjOivgeS7o+egge+8iOW3sui/kOihjOmqjOivge+8iQrilIIgICAgICAg4pSU4pSA4pSAIGZpZ3VyZXMvICAgICAgICAgICAgICAgLnN2ZyDlm77ooajvvIjku6PnoIHlj6/lho3nlJ/miJDvvIkK4pSCCuKUnOKUgOKUgCBhc3NldHMvICAgICAgICAgICAgICAgICAgICAgICAgIyDpobnnm67otYTkuqcK4pSCICAg4pSc4pSA4pSAIHNwb25zb3JfYWxpcGF5X3FyLnBuZyAgICAgICMg5pSv5LuY5a6d6LWe6LWP56CBCuKUgiAgIOKUlOKUgOKUgCBzcG9uc29yX3dlY2hhdF9xci5wbmcgICAgICAjIOW+ruS/oei1nui1j+eggQrilIIK4pSU4pSA4pSAIFvlhbbku5bmlofku7ZdCmBgYAojIyDwn5ug77iPIOW/q+mAn+W8gOWniwoKIyMjIOeOr+Wig+S+nei1lgoKYGBgYmFzaApwaXAgaW5zdGFsbCBudW1weSBtYXRwbG90bGliIHNjaXB5IHNjaWtpdC1yZiBweWZtbSBweW11cGRmIHBkZnBsdW1iZXIKCiMg5Y+v6YCJ77ya56eR5a2m57uY5Zu+6aOO5qC8CnBpcCBpbnN0YWxsIHNjaWVuY2VwbG90cwpgYGAKCiMjIyDov5DooYznpLrkvosKCmBgYGJhc2gKIyDlpI3njrAgUG96YXIg5b6u5rOi5bel56iLIOesrDTnq6Ag6Zi75oqX5Yy56YWN5a6e5L6LCnB5dGhvbiBzdHVkeV9ub3Rlcy9wb3phci9jb2RlL3BvemFyY2gwNF9leGFtcGxlcy5weQoKIyDnlJ/miJAgQmFsYW5pcyDlpKnnur/mlrnlkJHlm74KcHl0aG9uIHN0dWR5X25vdGVzL2JhbGFuaXMvY29kZS9iYWxhbmlzY2gwNl9leGFtcGxlcy5weQoKIyBGRFREIOeUteejgeWcuuS8oOaSreWPr+inhuWMlgpweXRob24gc3R1ZHlfbm90ZXMvdGFmbG92ZS9jb2RlL3RhZmxvdmVfZmR0ZF8xZC5weQoKIyDnlLXlipvnlLXlrZDvvJrljZXnm7jlhajmjqfmoaUgzrEg5omr5o+PICsg5LiJ55u45pW05rWBICsg55S15a655ruk5rOi6LCQ5rOi6LCxCnB5dGhvbiBzdHVkeV9ub3Rlcy9wZV9wb3dlcl9lbGVjdHJvbmljc19jb3Vyc2UvY29kZS9wZV9jaDAyX3JlY3RpZmllci5weQoKIyDnlLXlipvnlLXlrZAgY2gwOO+8muWPjea/gENDTS/mraPmv4DlupTlipsvRk9D55S15rWB546vL+WFieS8j01QUFQvTENMIOmqjOivge+8iOWFqDjnq6DmlLblrpjvvIkKcHl0aG9uIHN0dWR5X25vdGVzL3BlX3Bvd2VyX2VsZWN0cm9uaWNzX2NvdXJzZS9jb2RlL3BlX2NoMDhfYXBwbGljYXRpb25zLnB5CmBgYAoKIyMjIOeUn+aIkOWbvuihqAoKYGBgYmFzaApweXRob24gc3R1ZHlfbm90ZXMvcG96YXIvY29kZS9wb3phcmNoMDRfZXhhbXBsZXMucHkKIyDovpPlh7o6IHN0dWR5X25vdGVzL3BvemFyL2ZpZ3VyZXMvZXgwNF8wMV9zZXJpZXNfaW1wZWRhbmNlLnBuZwpgYGAKCi0tLQoKIyMg8J+TiiDmiJDmnpznu5/orqEKCnwg5oyH5qCHIHwg5pWw6YePIHwKfC0tLS0tLXw6LS0tLTp8Cnwg6KaG55uW5pWZ5p2QIHwgKioyNyDmnKzvvIjnlLXno4HlrabvvIkrIOeUteWKm+eUteWtkOWtpuaFleivvui9qOmBkyArIOeUteejgeWtpueyvuivu+i9qOmBkyoqIHwKfCBQeXRob24g5Luj56CB5paH5Lu2IHwgKiozNTArIOS4qioqIHwKfCDnlJ/miJDlm77ooaggfCAqKjEsMjAwKyDlvKAqKiB8Cnwg6KaG55uW56ug6IqCIHwgKiozNDIg56ug6IqC77yI55S156OB5a2m77yJKyA4IOeroO+8iOeUteWKm+eUteWtkO+8jDIwMjYtMTItMDMg5YWo6YOo5a6M5oiQ77yJKyDnlLXno4Hlrabnsr7or7vov5vooYzkuK3vvIhQYXVsIEVNQyBjaDEtNO+8jDIwMjYtMTItMDQg6LW377yJKiogfAp8IOaVmeadkOaVsOWtl+WMluaKgOiDvSB8ICoqMSDkuKrvvIjlpJrlubPlj7DniYggKyBPcGVuQ2xhdyDpgILphY3vvIkqKiB8CgotLS0KCiMjIPCfpJ0g5pSv5oyB5LiO5omT6LWPCgrlpoLmnpzov5nkuKrpobnnm67lr7nkvaDnmoTlrabkuaDmiJbnoJTnqbbmnInluK7liqnvvIzmrKLov47pgJrov4fku6XkuIvmlrnlvI/mlK/mjIHvvJoKCiMjIyBHaXRIdWIgU3BvbnNvcnMKWyFbR2l0SHViIFNwb25zb3JdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvR2l0SHViLVNwb25zb3ItZWE0YWFhP3N0eWxlPWZvci10aGUtYmFkZ2UmbG9nbz1naXRodWIpXShodHRwczovL2dpdGh1Yi5jb20vc3BvbnNvcnMveW91cnVzZXJuYW1lKQoKIyMjIEJ1eSBNZSBhIENvZmZlZQpbIVtCdXkgTWUgYSBDb2ZmZWVdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQnV5JTIwTWUlMjBhJTIwQ29mZmVlLWZmZGQwMD9zdHlsZT1mb3ItdGhlLWJhZGdlJmxvZ289YnV5LW1lLWEtY29mZmVlKV0oaHR0cHM6Ly93d3cuYnV5bWVhY29mZmVlLmNvbS95b3VydXNlcm5hbWUpCgojIyMg5b6u5L+hIC8g5pSv5LuY5a6d6LWe6LWP56CBCgo+IOaEn+iwouaCqOeahOaUr+aMge+8gQo+Cj4gPGltZyBzcmM9ImFzc2V0cy9zcG9uc29yX3dlY2hhdF9xci5wbmciIHdpZHRoPSIyMDAiIGFsdD0iV2VDaGF0IFFSIiAvPiA8aW1nIHNyYz0iYXNzZXRzL3Nwb25zb3JfYWxpcGF5X3FyLnBuZyIgd2lkdGg9IjIwMCIgYWx0PSJBbGlwYXkgUVIiIC8+CgotLS0KCiMjIPCfk4QgTGljZW5zZQoK5pys6aG555uu6YeH55SoIFtNSVQgTGljZW5zZV0oTElDRU5TRSnjgIIKCi0g4pyFIOWPr+S7pe+8miBmb3Jr44CBc3RhcuOAgeaPkOS6pCBQUuOAgeWtpuS5oOWPguiAgwotIOKchSDlj6/ku6XvvJrln7rkuo7ljp/liJvku6PnoIHov5vooYzkv67mlLnlkozlho3lj5HluIMKLSDinYwg56aB5q2i77ya5bCG5pys6aG555uu5YyF5ZCr55qE56yU6K6wL+S7o+eggeWjsOensOaYr+S9oOWOn+WIm+eahOaVmeadkOWGheWuuQotIOKdjCDnpoHmraLvvJrkvb/nlKjmnKzpobnnm67lkI3kuYnliIblj5HmnKrnu4/mjojmnYPnmoTmlZnmnZAgUERGCgotLS0KCiMjIPCfmY8g6Ie06LCiCgotICoq5pWZ5p2Q5L2c6ICF5LusKirvvJrmhJ/osKLmiYDmnInnlLXno4HlrabkuI7nlLXlipvnlLXlrZDlrabmlZnmnZDkvZzogIXnmoTljZPotorlt6XkvZwKLSAqKuWFrOW8gOivvueoi+i1hOa6kCoq77ya5Lit5Zu95aSn5a2mTU9PQ++8iOWTiOW3peWkpy/ljY7kuK3np5HlpKfnlLXlipvnlLXlrZDor77nqIvvvInjgIFNSVQgT3BlbkNvdXJzZVdhcmUKLSAqKuW8gOa6kOekvuWMuioq77ya5oSf6LCiIGBudW1weWDjgIFgc2NpcHlg44CBYG1hdHBsb3RsaWJg44CBYHNjaWtpdC1yZmAg562J6aG555uu55qE57u05oqk6ICFCi0gKipBSSBBZ2VudCDlubPlj7AqKu+8mnRleHRib29rLWRpZ2l0aXplciDmioDog73lt7LljYfnuqfkuLrlpJrlubPlj7DniYjmnKzvvIhPcGVuQ2xhdyAvIENsYXVkZSBDb2RlIC8g6aOe5LmmIEFpbHkg562J77yJ77yM5oSf6LCi5ZCE5bmz5Y+w5o+Q5L6b55qEIGFnZW50IOi/kOihjOeOr+WigwoK
+# 🔬 Auto-Textbook-Processor & Electromagnetism Notes
+
+> **27本电磁学经典教材的 Python 复现 · 电力电子学慕课数字化笔记 · 1,200+ 张科学图表 · 350+ 份可运行代码**
+
+[![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/yourusername/auto-textbook-processor.svg?style=social)](https://github.com/yourusername/auto-textbook-processor/stargazers)
+
+---
+
+## ⚠️ 免责声明（重要）
+
+> **本项目不包含任何受版权保护的原版 PDF 或电子书文件。**
+>
+> 所有内容均为个人学习笔记、基于物理定律的原创 Python 仿真代码、以及从公开公式推导生成的科学图表，属于合理使用（Fair Use）。
+>
+> 本项目仅包含个人对基本电磁学理论的理解与代码实现，不对任何教材内容主张版权。如需原书请通过正规渠道**购买支持正版**。
+
+---
+
+## 📖 项目简介
+
+本项目是本人历时多年积累的**电磁场与微波技术**学习资源库，包含：
+
+- 📚 **27本电磁学经典教材**的系统性学习笔记（Markdown + LaTeX 公式）
+- ⚡ **电力电子学第二条学习轨道**（`study_notes/pe_power_electronics_course/`）：依据哈工大/华中科大慕课大纲与王兆安《电力电子技术》等公开书目整理，公式自主推导、代码自主编写。**全 8 章已于 2026-12-03 完成**（器件→整流→逆变→DC-DC→AC-AC→PWM/软开关→驱动保护磁件→应用专题，收官章聚焦开关电源/电机驱动/新能源/工程机械电动化）
+- 🧲 **电磁学精读第三条学习轨道**（`study_notes/em_electromagnetics_course/`，2026-12-04 启动）：从 Paul《Introduction to Electromagnetic Compatibility》精读起步（ch1-5 已完成：EMC 问题框架 + 法规限值体系 + 频域频谱分析 + 传输线 + 非理想器件），后续推进传导发射/屏蔽/串扰等章，再扩展至其余电磁学书目；以本仓库各书 `notes/` 完整精洗版为底本，数值验证代码自主编写
+- 💻 **350+ 个可运行的 Python 仿真程序**（覆盖传输线、天线、FDTD、FEM、散射、电力电子拓扑等）
+- 📊 **1,200+ 张科学图表**（由代码生成，非扫描件，展示电磁场分布、频响特性、史密斯圆图等）
+- 🤖 **多平台教材数字化技能**（`skills/textbook-digitizer/`）：平台中立的六阶段流水线，面向 OpenClaw / Claude Code / 飞书 Aily 等任意 AI agent 平台（OpenClaw 适配保留于 `openclaw_skills/`）
+
+### 覆盖的主要教材
+
+| 领域 | 代表书籍 |
+|------|---------|
+| 电磁场理论 | Griffiths《Introduction to Electrodynamics》, Jackson《Classical Electrodynamics》 |
+| 微波工程 | Pozar《Microwave Engineering》, Collin《Foundations for Microwave Engineering》 |
+| 天线 | Balanis《Antenna Theory》, Kraus《Antennas》 |
+| 计算电磁学 | Taflove《Computational Electrodynamics》, Jin《The Finite Element Method》 |
+| 微波技术 | 梁昌洪《简明微波》, 廖承恩《微波技术基础》 |
+| 经典电动力学 | Landau《Electrodynamics of Continuous Media》, 郭硕鸿《电动力学》 |
+| **电力电子学** | 王兆安《电力电子技术》（哈工大慕课体系）, 陈坚《电力电子学》（华中科大慕课体系）, Kassakian《Principles of Power Electronics》（MIT OCW） |
+
+---
+
+## 📂 目录结构
+
+```
+
+auto-textbook-processor/
+├── .gitignore                     # 过滤原始PDF等版权材料
+├── README.md                      # 本文件
+├── LICENSE                        # MIT License
+│
+├── skills/                        # 多平台教材数字化技能（规范版）
+│   └── textbook-digitizer/
+│       ├── SKILL.md               # 平台中立的六阶段流水线定义
+│       └── references/            # OCR/模板/审计参考
+│
+├── openclaw_skills/               # OpenClaw 适配（向后兼容入口）
+│   ├── SKILL.md                   # 指向规范版的适配说明
+│   ├── textbook-digitizer.skill   # 触发器配置
+│   └── references/                # OCR/模板/审计参考
+│
+├── study_notes/                   # 全部教材（按书名/课程分目录）
+│   ├── {book_name}/               # 27本电磁学教材
+│   │   ├── notes/                 .md 中英双语笔记
+│   │   ├── code/                  .py 例题复现代码
+│   │   └── figures/               .png 科学图表（本地，未推送GitHub）
+│   ├── pe_power_electronics_course/   # 电力电子学慕课轨道（2026-11 起，全8章完成）
+│       ├── README.md              学习计划与参考来源
+│       ├── notes/                 PE_ch01–08 章节笔记（Markdown+LaTeX，全8章完成）
+│       ├── code/                  每章复现代码（已运行验证）
+│       └── figures/               .svg 图表（代码可再生成）
+│   └── em_electromagnetics_course/    # 电磁学精读轨道（2026-12-04 起，进行中）
+│       ├── README.md              精读计划（Paul EMC 起步）与质量标准
+│       ├── notes/                 EM_paul_ch01-05… 精读笔记
+│       ├── code/                  数值验证代码（已运行验证）
+│       └── figures/               .svg 图表（代码可再生成）
+│
+├── assets/                        # 项目资产
+│   ├── sponsor_alipay_qr.png      # 支付宝赞赏码
+│   └── sponsor_wechat_qr.png      # 微信赞赏码
+│
+└── [其他文件]
+```
+## 🛠️ 快速开始
+
+### 环境依赖
+
+```bash
+pip install numpy matplotlib scipy scikit-rf pyfmm pymupdf pdfplumber
+
+# 可选：科学绘图风格
+pip install scienceplots
+```
+
+### 运行示例
+
+```bash
+# 复现 Pozar 微波工程 第4章 阻抗匹配实例
+python study_notes/pozar/code/pozarch04_examples.py
+
+# 生成 Balanis 天线方向图
+python study_notes/balanis/code/balanisch06_examples.py
+
+# FDTD 电磁场传播可视化
+python study_notes/taflove/code/taflove_fdtd_1d.py
+
+# 电力电子：单相全控桥 α 扫描 + 三相整流 + 电容滤波谐波谱
+python study_notes/pe_power_electronics_course/code/pe_ch02_rectifier.py
+
+# 电力电子 ch08：反激CCM/正激应力/FOC电流环/光伏MPPT/LCL 验证（全8章收官）
+python study_notes/pe_power_electronics_course/code/pe_ch08_applications.py
+```
+
+### 生成图表
+
+```bash
+python study_notes/pozar/code/pozarch04_examples.py
+# 输出: study_notes/pozar/figures/ex04_01_series_impedance.png
+```
+
+---
+
+## 📊 成果统计
+
+| 指标 | 数量 |
+|------|:----:|
+| 覆盖教材 | **27 本（电磁学）+ 电力电子学慕课轨道 + 电磁学精读轨道** |
+| Python 代码文件 | **350+ 个** |
+| 生成图表 | **1,200+ 张** |
+| 覆盖章节 | **342 章节（电磁学）+ 8 章（电力电子，2026-12-03 全部完成）+ 电磁学精读进行中（Paul EMC ch1-5，2026-12-04 起）** |
+| 教材数字化技能 | **1 个（多平台版 + OpenClaw 适配）** |
+
+---
+
+## 🤝 支持与打赏
+
+如果这个项目对你的学习或研究有帮助，欢迎通过以下方式支持：
+
+### GitHub Sponsors
+[![GitHub Sponsor](https://img.shields.io/badge/GitHub-Sponsor-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/yourusername)
+
+### Buy Me a Coffee
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee)](https://www.buymeacoffee.com/yourusername)
+
+### 微信 / 支付宝赞赏码
+
+> 感谢您的支持！
+>
+> <img src="assets/sponsor_wechat_qr.png" width="200" alt="WeChat QR" /> <img src="assets/sponsor_alipay_qr.png" width="200" alt="Alipay QR" />
+
+---
+
+## 📄 License
+
+本项目采用 [MIT License](LICENSE)。
+
+- ✅ 可以： fork、star、提交 PR、学习参考
+- ✅ 可以：基于原创代码进行修改和再发布
+- ❌ 禁止：将本项目包含的笔记/代码声称是你原创的教材内容
+- ❌ 禁止：使用本项目名义分发未经授权的教材 PDF
+
+---
+
+## 🙏 致谢
+
+- **教材作者们**：感谢所有电磁学与电力电子学教材作者的卓越工作
+- **公开课程资源**：中国大学MOOC（哈工大/华中科大电力电子课程）、MIT OpenCourseWare
+- **开源社区**：感谢 `numpy`、`scipy`、`matplotlib`、`scikit-rf` 等项目的维护者
+- **AI Agent 平台**：textbook-digitizer 技能已升级为多平台版本（OpenClaw / Claude Code / 飞书 Aily 等），感谢各平台提供的 agent 运行环境
+

@@ -1,1 +1,70 @@
-IyDnlLXno4Hlrabnsr7or7vovajpgZPvvIhFbGVjdHJvbWFnbmV0aWNzIERlZXAtUmVhZGluZyBUcmFja++8iQoKPiDnlLXlipvnlLXlrZDlrabovajpgZPvvIhgLi4vcGVfcG93ZXJfZWxlY3Ryb25pY3NfY291cnNlL2DvvInmlLblrpjlkI7nmoTnrKzkuInmnaHlrabkuaDovajpgZPvvJoqKueUteejgeWtpueyvuivuyoq77yM5LuOIFBhdWzjgIpJbnRyb2R1Y3Rpb24gdG8gRWxlY3Ryb21hZ25ldGljIENvbXBhdGliaWxpdHnjgIvlh7rlj5HvvIzlkI7nu63mjqjov5sgSGFycmluZ3RvbiAvIFRhZmxvdmUgLyBKaW4gLyBQb3phciAvIOaigeaYjOa0qiDnrYnkuabnm67jgILku6XmnKzku5PlupMgYHN0dWR5X25vdGVzL3tib29rfS9ub3Rlcy9gIOS4i+eahOWujOaVtOeyvua0l+eJiOeslOiusOS4uueyvuivu+W6leacrO+8jOS6pOWPiemqjOivgeaVsOWAvOiHquS4u+aOqOWvvOOAgeS7o+eggeiHquS4u+e8luWGme+8jOS4jeWQq+S7u+S9leaVmeadkOWOn+aWh+WkjeWItuOAggoKIyMg55uu5b2V57uT5p6ECgpgYGAKZW1fZWxlY3Ryb21hZ25ldGljc19jb3Vyc2UvCuKUnOKUgOKUgCBSRUFETUUubWQgICAgICAgICAgIyDmnKzmlofku7YK4pSc4pSA4pSAIG5vdGVzLyAgICAgICAgICAgICAjIOeyvuivu+eslOiusO+8iE1hcmtkb3duICsgTGFUZVjvvIzmr4/ova4g4omlNUtC77yM5ZCr5rqv5rqQ77yJCuKUgiAgIOKUnOKUgOKUgCBFTV9wYXVsX2NoMDEtMDJfaW50cm9fbGltaXRzLm1kICAgUGF1bCBjaDEtMu+8mkVNQ+mXrumimOahhuaetiArIOazleinhOmZkOWAvOS9k+ezuwrilIIgICDilJzilIDilIAgRU1fcGF1bF9jaDAzX3NwZWN0cmEubWQgICAgICAgICAgIFBhdWwgY2gz77ya6aKR5Z+f5LiO6aKR6LCx5YiG5p6Q77yI5qKv5b2i6ISJ5Yay5Y+Mc2luY+WMhee7nO+8iQrilIIgICDilJTilIDilIAgRU1fcGF1bF9jaDA0X2xpbmVzLm1kICAgICAgICAgICAgIFBhdWwgY2g077ya5Lyg6L6T57q/5LiO5L+h5Y+35a6M5pW05oCn77yI5Y+N5by55Zu+L+aMr+mTgy/OuzTlj5jmjaLvvIkK4pSc4pSA4pSAIGNvZGUvICAgICAgICAgICAgICAjIOmqjOivgeS7o+egge+8iOavj+i9ruWvueW6lO+8jOW3sui/kOihjOmqjOivge+8iQrilIIgICDilJzilIDilIAgZW1fcGF1bF9jaDAxMDJfbGltaXRzLnB5CuKUgiAgIOKUnOKUgOKUgCBlbV9wYXVsX2NoMDNfc3BlY3RyYS5weQrilIIgICDilJTilIDilIAgZW1fcGF1bF9jaDA0X2xpbmVzLnB5CuKUlOKUgOKUgCBmaWd1cmVzLyAgICAgICAgICAgIyDku6PnoIHnlJ/miJDnmoQgU1ZHIOWbvuihqO+8iOi/kOihjOS7o+eggeS6puWPr+WGjeeUn+aIkO+8iQogICAg4pSc4pSA4pSAIGVtX3BhdWxfY2gwMTAyX2xpbWl0cy5zdmcgICBGQ0MvQ0lTUFIgMjIg5Lyg5a+8K+i+kOWwhOmZkOWAvOWPoOWKoAogICAg4pSc4pSA4pSAIGVtX3BhdWxfY2gwMTAyX2xpc24uc3ZnICAgICBMSVNOIOeugOWMlua6kOmYu+aKly3popHnjofnibnmgKcKICAgIOKUnOKUgOKUgCBlbV9wYXVsX2NoMDEwMl9lc2l6ZS5zdmcgICAgzrsvMTAg55S15bC65a+45Yik5o2uICsg5LiK5Y2H5rK/5Li055WM6LWw57q/6ZW/5bqmCiAgICDilJzilIDilIAgZW1fcGF1bF9jaDAzX2VudmVsb3BlLnN2ZyAgIOair+W9ouiEieWGsuWPjHNpbmPnsr7noa7ljIXnu5wgKyDkuInmrrXmuJDov5Hnur8KICAgIOKUnOKUgOKUgCBlbV9wYXVsX2NoMDNfcmlzZXRpbWUuc3ZnICAg5ZCM5LiA5pe26ZKf44CB5LiN5ZCM5LiK5Y2H5rK/55qE6auY6aKR5q615a+55q+UCiAgICDilJzilIDilIAgZW1fcGF1bF9jaDAzX2R1dHkuc3ZnICAgICAgIOWNoOepuuavlCAwLjUwIHZzIDAuNDXvvJrlgbbmrKHosJDms6Lku47pmbfpm7bliLDlho3nlJ8KICAgIOKUnOKUgOKUgCBlbV9wYXVsX2NoMDRfYm91bmNlLnN2ZyAgICAg5Y+N5by55Zu+77ya5Yy56YWNL+W8gOi3ry/kvY7pmLvkuInnp43nq6/mjqXnmoTotJ/ovb3lk43lupQKICAgIOKUnOKUgOKUgCBlbV9wYXVsX2NoMDRfemluLnN2ZyAgICAgICAg55+t6Lev5LiO5byA6Lev5pSv57q/6L6T5YWl55S15oqX77yIzrsvNCDosJDmjK/vvIkKICAgIOKUlOKUgOKUgCBlbV9wYXVsX2NoMDRfbG9zcy5zdmcgICAgICAg6LaL6IKk5rex5bqmICsg5a+85L2TL+S7i+i0qOaNn+iAl+mikeeOh+eJueaApwpgYGAKCiMjIOi/kOihjAoKYGBgYmFzaApwaXAgaW5zdGFsbCBudW1weSBtYXRwbG90bGliIHNjaXB5CnB5dGhvbiBlbV9wYXVsX2NoMDEwMl9saW1pdHMucHkgICAjIOWcqCBjb2RlLyDnm67lvZXkuIvvvIzovpPlh7rliLAgLi4vZmlndXJlcy/vvIxleGl0IDAgPSDlhajpg6jmlq3oqIDpgJrov4cKcHl0aG9uIGVtX3BhdWxfY2gwM19zcGVjdHJhLnB5ICAgICMg5ZCM5LiK77yM5ZCrIDUg57uE5pat6KiA77yIRkZU5a+56Kej5p6Q44CB5riQ6L+R57q/5pac546H44CB5bim5a6957qm5a6a44CB5Y2g56m65q+U44CB5Y2V6ISJ5YayRlTmoaXmjqXvvIkKcHl0aG9uIGVtX3BhdWxfY2gwNF9saW5lcy5weSAgICAgICMg5ZCM5LiK77yM5ZCrIDcg57uE5pat6KiA77yI57q/5Y+C5pWw44CB5Y+N5by557qn5pWw44CB6L6T5YWl6Zi75oqX44CB5b6u5bimzrVlZmbjgIHotovogqTmt7HluqbjgIHml7blu7booajvvIkKYGBgCgojIyDnq6DoioLmjqjov5vorqHliJLvvIhQYXVs44CKSW50cm9kdWN0aW9uIHRvIEVsZWN0cm9tYWduZXRpYyBDb21wYXRpYmlsaXR544CLMm5kIGVkLu+8iQoKfCDluo8gfCDnq6DoioIgfCDnirbmgIEgfAp8LS0tLXwtLS0tLS18LS0tLS0tfAp8IDAx4oCTMDIgfCBFTUMg6Zeu6aKY5qGG5p6277yI5LiJ6KaB57SgL+eUteWwuuWvuO+8iSsg5rOV6KeE6ZmQ5YC85L2T57O777yIRkNDL0NJU1BSL01JTC/ovabovobvvIkgfCDinIUgfAp8IDAzIHwg6aKR5Z+f5LiO6aKR6LCx5YiG5p6Q77yI5YKF6YeM5Y+25Y+Y5o2i44CB5qKv5b2i6ISJ5Yay6aKR6LCx5YyF57uc44CB5bim5a69LeS4iuWNh+aXtumXtO+8iSB8IOKchSB8CnwgMDQgfCDkvKDovpPnur/vvIjnibnmgKfpmLvmipfjgIHlj43lsITjgIHkuLLmibDln7rnoYDvvIkgfCDinIUgfAp8IDA1IHwg6Z2e55CG5oOz5Zmo5Lu277yI55S15a65L+eUteaEny/nlLXpmLvpq5jpopHmqKHlnovjgIHpk4HmsKfkvZPjgIHotovogqTmlYjlupTvvIkgfCDirJwg5LiL5LiA6L2uIHwKfCAwNiB8IOS8oOWvvOWPkeWwhO+8iENNL0RNIOWIhuino+OAgUxJU04g5rWL6YeP44CB5ruk5rOi5Zmo5o+S5YWl5o2f6ICX77yJIHwg4qycIHwKfCAwNyB8IOWkqee6v++8iOi1q+WFueWBtuaegeWtkOOAgeWNiuazouWBtuaegeWtkOOAgeWkqee6v+ezu+aVsOOAgUZyaWlz77yJIHwg4qycIHwKfCAwOCB8IOi+kOWwhOWPkeWwhO+8iOeUtS/no4HlgbbmnoHlrZDovpDlsITjgIFDTS9ETSDovpDlsITjgIHpmZDlgLznrKblkIjmgKfvvIkgfCDirJwgfAp8IDA5IHwg5Liy5omw77yI5a655oCnL+aEn+aAp+iApuWQiOOAgeS4iee6v+S8oOi+k+e6v+OAgU5FWFQvRkVYVO+8iSB8IOKsnCB8CnwgMTAgfCDlsY/olL3vvIjlsY/olL3mlYjog73jgIHotovogqTmt7HluqbjgIHlrZTnvJ3ms4TmvI/vvIkgfCDirJwgfAp8IDExIHwg57O757uf6K6+6K6h77yI5o6l5Zyw44CB5Y676ICm44CB5Y+g5bGC44CB5biD57q/6Ze06Led77yJIHwg4qycIHwKClBhdWwg5pS25a6Y5ZCO77yaSGFycmluZ3RvbuOAilRpbWUtSGFybW9uaWMgRWxlY3Ryb21hZ25ldGljIEZpZWxkc+OAi+KGkiBUYWZsb3ZlIEZEVEQg4oaSIEppbiBGRU0g4oaSIFBvemFyL+aigeaYjOa0qiDlvq7ms6Llt6XnqIvjgIIKCiMjIOi0qOmHj+agh+WHhu+8iOWvuem9kCB0ZXh0Ym9vay1kaWdpdGl6ZXIg5a6h6K6h77yJCgrmr4/ova7vvJrnrJTorrAg4omlNUtC44CBTGFUZVggYCRgL2AkJGAg6YWN5a+544CB5Luj56CBIGBleGl0IDBg44CB5Zu+IOKJpTEg5byg44CB5aS06YOo5rOo5piOIFNvdXJjZeOAggrliIbnuqfvvJrwn5+iIEEg4omlMTVLQivku6PnoIEr4omlMuWbviDCtyDwn5+hIEIgNeKAkzE1S0Igwrcg8J+foCBDIOeogOeWjyDCtyDwn5S0IEQgPDVLQiDov5Tlt6XjgIIKCiMjIOS4u+imgeWPguiAg+adpea6kAoKLSBQYXVsLCBDbGF5dG9uIFIu44CKSW50cm9kdWN0aW9uIHRvIEVsZWN0cm9tYWduZXRpYyBDb21wYXRpYmlsaXR544CLMm5kIGVkLiwgV2lsZXkgMjAwNu+8iOeyvuivu+W6leacrOS4uuacrOS7k+W6kyBgc3R1ZHlfbm90ZXMvcGF1bF9lbWMvbm90ZXMvYCDlrozmlbTnsr7mtJfniYjnrJTorrDvvIkKLSBDSVNQUiAxNi0xLTLvvIhMSVNOIOinhOiMg++8ieOAgUZDQyBQYXJ0IDE1IFN1YnBhcnQgQuOAgU1JTC1TVEQtNDYxReOAgUlFQyA2MTAwMC00IOezu+WIl+OAgUNJU1BSIDEyLzI144CBU0FFIEo1NTEvSjExMTPvvIjmoIflh4bpmZDlgLzkuI7mtYvor5Xmlrnms5Xmj4/ov7Dku6XmlZnmnZDovazov7DkuLrlh4bvvIkK
+# 电磁学精读轨道（Electromagnetics Deep-Reading Track）
+
+> 电力电子学轨道（`../pe_power_electronics_course/`）收官后的第三条学习轨道：**电磁学精读**，从 Paul《Introduction to Electromagnetic Compatibility》出发，后续推进 Harrington / Taflove / Jin / Pozar / 梁昌洪 等书目。以本仓库 `study_notes/{book}/notes/` 下的完整精洗版笔记为精读底本，交叉验证数值自主推导、代码自主编写，不含任何教材原文复制。
+
+## 目录结构
+
+```
+em_electromagnetics_course/
+├── README.md          # 本文件
+├── notes/             # 精读笔记（Markdown + LaTeX，每轮 ≥5KB，含溯源）
+│   ├── EM_paul_ch01-02_intro_limits.md   Paul ch1-2：EMC问题框架 + 法规限值体系
+│   ├── EM_paul_ch03_spectra.md           Paul ch3：频域与频谱分析（梯形脉冲双sinc包络）
+│   ├── EM_paul_ch04_lines.md             Paul ch4：传输线与信号完整性（反弹图/振铃/λ4变换）
+│   └── EM_paul_ch05_components.md        Paul ch5：非理想器件（SRF/四段频响/铁氧体，含2处底本勘误）
+├── code/              # 验证代码（每轮对应，已运行验证）
+│   ├── em_paul_ch0102_limits.py
+│   ├── em_paul_ch03_spectra.py
+│   ├── em_paul_ch04_lines.py
+│   └── em_paul_ch05_components.py
+└── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
+    ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
+    ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
+    ├── em_paul_ch0102_esize.svg    λ/10 电尺寸判据 + 上升沿临界走线长度
+    ├── em_paul_ch03_envelope.svg   梯形脉冲双sinc精确包络 + 三段渐近线
+    ├── em_paul_ch03_risetime.svg   同一时钟、不同上升沿的高频段对比
+    ├── em_paul_ch03_duty.svg       占空比 0.50 vs 0.45：偶次谐波从陷零到再生
+    ├── em_paul_ch04_bounce.svg     反弹图：匹配/开路/低阻三种端接的负载响应
+    ├── em_paul_ch04_zin.svg        短路与开路支线输入电抗（λ/4 谐振）
+    ├── em_paul_ch04_loss.svg       趋肤深度 + 导体/介质损耗频率特性
+    ├── em_paul_ch05_resistor.svg   1.05kΩ 电阻四段频响：|Z| 与相位（f1=126MHz、f0=1.23GHz）
+    ├── em_paul_ch05_cap_srf.svg    100pF/470pF/0.1µF 电容 SRF：加大容值反而更高阻抗
+    └── em_paul_ch05_inductor.svg   1.2µH 电感自谐振峰（111MHz）与 SRF 之上容性反转
+```
+
+## 运行
+
+```bash
+pip install numpy matplotlib scipy
+python em_paul_ch0102_limits.py   # 在 code/ 目录下，输出到 ../figures/，exit 0 = 全部断言通过
+python em_paul_ch03_spectra.py    # 同上，含 5 组断言（FFT对解析、渐近线斜率、带宽约定、占空比、单脉冲FT桥接）
+python em_paul_ch04_lines.py      # 同上，含 7 组断言（线参数、反弹级数、输入阻抗、微带εeff、趋肤深度、时延表）
+python em_paul_ch05_components.py # 同上，含 7 组断言（趋肤、双线参数、电阻四段频响、电容SRF、电感自谐振、共模扼流圈、磁珠）
+```
+
+## 章节推进计划（Paul《Introduction to Electromagnetic Compatibility》2nd ed.）
+
+| 序 | 章节 | 状态 |
+|----|------|------|
+| 01–02 | EMC 问题框架（三要素/电尺寸）+ 法规限值体系（FCC/CISPR/MIL/车辆） | ✅ |
+| 03 | 频域与频谱分析（傅里叶变换、梯形脉冲频谱包络、带宽-上升时间） | ✅ |
+| 04 | 传输线（特性阻抗、反射、串扰基础） | ✅ |
+| 05 | 非理想器件（电容/电感/电阻高频模型、铁氧体、趋肤效应） | ✅ |
+| 06 | 传导发射（CM/DM 分解、LISN 测量、滤波器插入损耗） | ⬜ 下一轮 |
+| 07 | 天线（赫兹偶极子、半波偶极子、天线系数、Friis） | ⬜ |
+| 08 | 辐射发射（电/磁偶极子辐射、CM/DM 辐射、限值符合性） | ⬜ |
+| 09 | 串扰（容性/感性耦合、三线传输线、NEXT/FEXT） | ⬜ |
+| 10 | 屏蔽（屏蔽效能、趋肤深度、孔缝泄漏） | ⬜ |
+| 11 | 系统设计（接地、去耦、叠层、布线间距） | ⬜ |
+
+Paul 收官后：Harrington《Time-Harmonic Electromagnetic Fields》→ Taflove FDTD → Jin FEM → Pozar/梁昌洪 微波工程。
+
+## 质量标准（对齐 textbook-digitizer 审计）
+
+每轮：笔记 ≥5KB、LaTeX `$`/`$$` 配对、代码 `exit 0`、图 ≥1 张、头部注明 Source。
+分级：🟢 A ≥15KB+代码+≥2图 · 🟡 B 5–15KB · 🟠 C 稀疏 · 🔴 D <5KB 返工。
+
+## 主要参考来源
+
+- Paul, Clayton R.《Introduction to Electromagnetic Compatibility》2nd ed., Wiley 2006（精读底本为本仓库 `study_notes/paul_emc/notes/` 完整精洗版笔记）
+- CISPR 16-1-2（LISN 规范）、FCC Part 15 Subpart B、MIL-STD-461E、IEC 61000-4 系列、CISPR 12/25、SAE J551/J1113（标准限值与测试方法描述以教材转述为准）
