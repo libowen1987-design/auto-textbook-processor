@@ -11,12 +11,14 @@ em_electromagnetics_course/
 │   ├── EM_paul_ch01-02_intro_limits.md   Paul ch1-2：EMC问题框架 + 法规限值体系
 │   ├── EM_paul_ch03_spectra.md           Paul ch3：频域与频谱分析（梯形脉冲双sinc包络）
 │   ├── EM_paul_ch04_lines.md             Paul ch4：传输线与信号完整性（反弹图/振铃/λ4变换）
-│   └── EM_paul_ch05_components.md        Paul ch5：非理想器件（SRF/四段频响/铁氧体，含2处底本勘误）
+│   ├── EM_paul_ch05_components.md        Paul ch5：非理想器件（SRF/四段频响/铁氧体，含2处底本勘误）
+│   └── EM_paul_ch06_conducted.md         Paul ch6：传导发射（LISN/CM-DM分解/π滤波器/电源拓扑，含3处底本勘误）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
 │   ├── em_paul_ch04_lines.py
-│   └── em_paul_ch05_components.py
+│   ├── em_paul_ch05_components.py
+│   └── em_paul_ch06_conducted.py
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -29,7 +31,10 @@ em_electromagnetics_course/
     ├── em_paul_ch04_loss.svg       趋肤深度 + 导体/介质损耗频率特性
     ├── em_paul_ch05_resistor.svg   1.05kΩ 电阻四段频响：|Z| 与相位（f1=126MHz、f0=1.23GHz）
     ├── em_paul_ch05_cap_srf.svg    100pF/470pF/0.1µF 电容 SRF：加大容值反而更高阻抗
-    └── em_paul_ch05_inductor.svg   1.2µH 电感自谐振峰（111MHz）与 SRF 之上容性反转
+    ├── em_paul_ch05_inductor.svg   1.2µH 电感自谐振峰（111MHz）与 SRF 之上容性反转
+    ├── em_paul_ch06_lisn.svg       LISN 四元件阻抗-频率特性（50 µH/1 µF 修正值 + 传导频段）
+    ├── em_paul_ch06_cm_dm.svg      CM/DM 相位诊断：V_P/V_N 相位差 0°→CM、180°→DM + 模态分离
+    └── em_paul_ch06_filter_map.svg π滤波元件分工图：4 kHz/15.7 kHz/62 kHz/1 MHz 四个特征频率
 ```
 
 ## 运行
@@ -40,6 +45,7 @@ python em_paul_ch0102_limits.py   # 在 code/ 目录下，输出到 ../figures/�
 python em_paul_ch03_spectra.py    # 同上，含 5 组断言（FFT对解析、渐近线斜率、带宽约定、占空比、单脉冲FT桥接）
 python em_paul_ch04_lines.py      # 同上，含 7 组断言（线参数、反弹级数、输入阻抗、微带εeff、趋肤深度、时延表）
 python em_paul_ch05_components.py # 同上，含 7 组断言（趋肤、双线参数、电阻四段频响、电容SRF、电感自谐振、共模扼流圈、磁珠）
+python em_paul_ch06_conducted.py  # 同上，含 7 组断言（LISN表复算与勘误、CM/DM分解可逆、地线电感、Y电容、X电容/漏感、插入损耗陷阱、Buck/时钟勘误）
 ```
 
 ## 章节推进计划（Paul《Introduction to Electromagnetic Compatibility》2nd ed.）
@@ -50,8 +56,8 @@ python em_paul_ch05_components.py # 同上，含 7 组断言（趋肤、双线�
 | 03 | 频域与频谱分析（傅里叶变换、梯形脉冲频谱包络、带宽-上升时间） | ✅ |
 | 04 | 传输线（特性阻抗、反射、串扰基础） | ✅ |
 | 05 | 非理想器件（电容/电感/电阻高频模型、铁氧体、趋肤效应） | ✅ |
-| 06 | 传导发射（CM/DM 分解、LISN 测量、滤波器插入损耗） | ⬜ 下一轮 |
-| 07 | 天线（赫兹偶极子、半波偶极子、天线系数、Friis） | ⬜ |
+| 06 | 传导发射（CM/DM 分解、LISN 测量、滤波器插入损耗） | ✅ |
+| 07 | 天线（赫兹偶极子、半波偶极子、天线系数、Friis） | ⬜ 下一轮 |
 | 08 | 辐射发射（电/磁偶极子辐射、CM/DM 辐射、限值符合性） | ⬜ |
 | 09 | 串扰（容性/感性耦合、三线传输线、NEXT/FEXT） | ⬜ |
 | 10 | 屏蔽（屏蔽效能、趋肤深度、孔缝泄漏） | ⬜ |
