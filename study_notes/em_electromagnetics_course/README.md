@@ -12,13 +12,15 @@ em_electromagnetics_course/
 │   ├── EM_paul_ch03_spectra.md           Paul ch3：频域与频谱分析（梯形脉冲双sinc包络）
 │   ├── EM_paul_ch04_lines.md             Paul ch4：传输线与信号完整性（反弹图/振铃/λ4变换）
 │   ├── EM_paul_ch05_components.md        Paul ch5：非理想器件（SRF/四段频响/铁氧体，含2处底本勘误）
-│   └── EM_paul_ch06_conducted.md         Paul ch6：传导发射（LISN/CM-DM分解/π滤波器/电源拓扑，含3处底本勘误）
+│   ├── EM_paul_ch06_conducted.md         Paul ch6：传导发射（LISN/CM-DM分解/π滤波器/电源拓扑，含3处底本勘误）
+│   └── EM_paul_ch07_antennas.md          Paul ch7：天线（偶极子/小环/天线因子/AF链/Friis/多径，含7处底本勘误+2项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
 │   ├── em_paul_ch04_lines.py
 │   ├── em_paul_ch05_components.py
-│   └── em_paul_ch06_conducted.py
+│   ├── em_paul_ch06_conducted.py
+│   └── em_paul_ch07_antennas.py
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -34,7 +36,10 @@ em_electromagnetics_course/
     ├── em_paul_ch05_inductor.svg   1.2µH 电感自谐振峰（111MHz）与 SRF 之上容性反转
     ├── em_paul_ch06_lisn.svg       LISN 四元件阻抗-频率特性（50 µH/1 µF 修正值 + 传导频段）
     ├── em_paul_ch06_cm_dm.svg      CM/DM 相位诊断：V_P/V_N 相位差 0°→CM、180°→DM + 模态分离
-    └── em_paul_ch06_filter_map.svg π滤波元件分工图：4 kHz/15.7 kHz/62 kHz/1 MHz 四个特征频率
+    ├── em_paul_ch06_filter_map.svg π滤波元件分工图：4 kHz/15.7 kHz/62 kHz/1 MHz 四个特征频率
+    ├── em_paul_ch07_patterns.svg   归一化方向图（极坐标）：赫兹/半波/全波偶极子
+    ├── em_paul_ch07_loop_fcc.svg   1cm² PCB环 100mA 辐射 vs FCC Class B 限值（例7.2 超限0.8dB）
+    └── em_paul_ch07_multipath.svg  地面反射因子 |F| 等值图：频率×天线高度扫描（深零点与1–4m扫描必要性）
 ```
 
 ## 运行
@@ -46,6 +51,7 @@ python em_paul_ch03_spectra.py    # 同上，含 5 组断言（FFT对解析、�
 python em_paul_ch04_lines.py      # 同上，含 7 组断言（线参数、反弹级数、输入阻抗、微带εeff、趋肤深度、时延表）
 python em_paul_ch05_components.py # 同上，含 7 组断言（趋肤、双线参数、电阻四段频响、电容SRF、电感自谐振、共模扼流圈、磁珠）
 python em_paul_ch06_conducted.py  # 同上，含 7 组断言（LISN表复算与勘误、CM/DM分解可逆、地线电感、Y电容、X电容/漏感、插入损耗陷阱、Buck/时钟勘误）
+python em_paul_ch07_antennas.py   # 同上，含 7 组断言（赫兹偶极子+勘误②、小环精确推迟势判决、半波73Ω+勘误③+例7.3、阵因子、方向性/AF链+勘误④、Friis+勘误⑤、反射多径+双锥+勘误⑥⑦）
 ```
 
 ## 章节推进计划（Paul《Introduction to Electromagnetic Compatibility》2nd ed.）
@@ -57,8 +63,8 @@ python em_paul_ch06_conducted.py  # 同上，含 7 组断言（LISN表复算与�
 | 04 | 传输线（特性阻抗、反射、串扰基础） | ✅ |
 | 05 | 非理想器件（电容/电感/电阻高频模型、铁氧体、趋肤效应） | ✅ |
 | 06 | 传导发射（CM/DM 分解、LISN 测量、滤波器插入损耗） | ✅ |
-| 07 | 天线（赫兹偶极子、半波偶极子、天线系数、Friis） | ⬜ 下一轮 |
-| 08 | 辐射发射（电/磁偶极子辐射、CM/DM 辐射、限值符合性） | ⬜ |
+| 07 | 天线（赫兹偶极子、半波偶极子、天线系数、Friis） | ✅ |
+| 08 | 辐射发射（电/磁偶极子辐射、CM/DM 辐射、限值符合性） | ⬜ 下一轮 |
 | 09 | 串扰（容性/感性耦合、三线传输线、NEXT/FEXT） | ⬜ |
 | 10 | 屏蔽（屏蔽效能、趋肤深度、孔缝泄漏） | ⬜ |
 | 11 | 系统设计（接地、去耦、叠层、布线间距） | ⬜ |
