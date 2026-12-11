@@ -14,7 +14,8 @@ em_electromagnetics_course/
 │   ├── EM_paul_ch05_components.md        Paul ch5：非理想器件（SRF/四段频响/铁氧体，含2处底本勘误）
 │   ├── EM_paul_ch06_conducted.md         Paul ch6：传导发射（LISN/CM-DM分解/π滤波器/电源拓扑，含3处底本勘误）
 │   ├── EM_paul_ch07_antennas.md          Paul ch7：天线（偶极子/小环/天线因子/AF链/Friis/多径，含7处底本勘误+2项判决）
-│   └── EM_paul_ch08_radiated.md          Paul ch8：辐射发射（CM/DM分解/差模回路面/共模导线/探头/抗扰模型/转移阻抗，含5处底本勘误）
+│   ├── EM_paul_ch08_radiated.md          Paul ch8：辐射发射（CM/DM分解/差模回路面/共模导线/探头/抗扰模型/转移阻抗，含5处底本勘误）
+│   └── EM_paul_ch09_crosstalk.md         Paul ch9：串扰（三导体线参数/弱耦合集总模型/NE-FE/时域导数模型/公共阻抗，含2处底本勘误+4项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -22,7 +23,8 @@ em_electromagnetics_course/
 │   ├── em_paul_ch05_components.py
 │   ├── em_paul_ch06_conducted.py
 │   ├── em_paul_ch07_antennas.py
-│   └── em_paul_ch08_radiated.py
+│   ├── em_paul_ch08_radiated.py
+│   └── em_paul_ch09_crosstalk.py
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -44,7 +46,10 @@ em_electromagnetics_course/
     ├── em_paul_ch07_multipath.svg  地面反射因子 |F| 等值图：频率×天线高度扫描（深零点与1–4m扫描必要性）
     ├── em_paul_ch08_cm_dm.svg      CM vs DM 辐射：同场强下共模仅需 8 µA（底本"8 mA"为千倍之误）+ 30 MHz 双模交点
     ├── em_paul_ch08_probe.svg      电流探头单位判决：+4.04 常数在 dBµV 口径闭合，dBmV 读数偏低恰 60 dB
-    └── em_paul_ch08_suscept.svg    抗扰感应电压（磁/电两条路径）：匹配端重合 + 20 dB/dec + 40 MHz 适用界
+    ├── em_paul_ch08_suscept.svg    抗扰感应电压（磁/电两条路径）：匹配端重合 + 20 dB/dec + 40 MHz 适用界
+    ├── em_paul_ch09_dominance.svg  NE 串扰频响：50Ω 感性主导 / 1kΩ 容性主导 + 勘误①标注 + λ/6 拐点
+    ├── em_paul_ch09_fext.svg       FEXT 抵消判决：弱耦合齐次抵消至数值底 / 紧排线 12% 残差 / 非齐次不抵消
+    └── em_paul_ch09_timedomain.svg 时域导数模型：梯形波→边沿尖峰 peak=M·Vpp/tr + CI 基底
 ```
 
 ## 运行
@@ -58,6 +63,7 @@ python em_paul_ch05_components.py # 同上，含 7 组断言（趋肤、双线�
 python em_paul_ch06_conducted.py  # 同上，含 7 组断言（LISN表复算与勘误、CM/DM分解可逆、地线电感、Y电容、X电容/漏感、插入损耗陷阱、Buck/时钟勘误）
 python em_paul_ch07_antennas.py   # 同上，含 7 组断言（赫兹偶极子+勘误②、小环精确推迟势判决、半波73Ω+勘误③+例7.3、阵因子、方向性/AF链+勘误④、Friis+勘误⑤、反射多径+双锥+勘误⑥⑦）
 python em_paul_ch08_radiated.py   # 同上，含 7 组断言（(8.12)/(8.16)系数、勘误①共模8µA+68dB自洽、勘误②探头+4.04、勘误③预测式−13.58、Z₀/R恒等式判决、勘误④单位+低频极限、勘误⑤√d判决）
+python em_paul_ch09_crosstalk.py  # 同上，含 7 组断言（速度、排线Neumann自推+邻近5:1量化、地平面镜像恒等、勘误①主导判据反向、FEXT抵消双判决、时域峰值+CI交越、屏蔽式同轴极限）
 ```
 
 ## 章节推进计划（Paul《Introduction to Electromagnetic Compatibility》2nd ed.）
@@ -71,8 +77,8 @@ python em_paul_ch08_radiated.py   # 同上，含 7 组断言（(8.12)/(8.16)系�
 | 06 | 传导发射（CM/DM 分解、LISN 测量、滤波器插入损耗） | ✅ |
 | 07 | 天线（赫兹偶极子、半波偶极子、天线系数、Friis） | ✅ |
 | 08 | 辐射发射（CM/DM 分解、差模回路面、共模导线、抗扰模型、转移阻抗） | ✅ |
-| 09 | 串扰（电容性/电感性耦合、三线传输线、NEXT/FEXT） | ⬜ 下一轮 |
-| 10 | 屏蔽（屏蔽效能、趋肤深度、孔缝泄漏） | ⬜ |
+| 09 | 串扰（电容性/电感性耦合、三线传输线、NEXT/FEXT） | ✅ |
+| 10 | 屏蔽（屏蔽效能、趋肤深度、孔缝泄漏） | ⬜ 下一轮 |
 | 11 | 系统设计（接地、去耦、叠层、布线间距） | ⬜ |
 
 Paul 收官后：Harrington《Time-Harmonic Electromagnetic Fields》→ Taflove FDTD → Jin FEM → Pozar/梁昌洪 微波工程。

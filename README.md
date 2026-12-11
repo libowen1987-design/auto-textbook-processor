@@ -24,7 +24,7 @@
 
 - 📚 **27本电磁学经典教材**的系统性学习笔记（Markdown + LaTeX 公式）
 - ⚡ **电力电子学第二条学习轨道**（`study_notes/pe_power_electronics_course/`）：依据哈工大/华中科大慕课大纲与王兆安《电力电子技术》等公开书目整理，公式自主推导、代码自主编写。**全 8 章已于 2026-12-03 完成**（器件→整流→逆变→DC-DC→AC-AC→PWM/软开关→驱动保护磁件→应用专题，收官章聚焦开关电源/电机驱动/新能源/工程机械电动化）
-- 🧲 **电磁学精读第三条学习轨道**（`study_notes/em_electromagnetics_course/`，2026-12-04 启动）：从 Paul《Introduction to Electromagnetic Compatibility》精读起步（ch1-8 已完成：EMC 问题框架 + 法规限值体系 + 频域频谱分析 + 传输线 + 非理想器件 + 传导发射 + 天线 + 辐射发射），后续推进串扰/屏蔽/系统设计等章，再扩展至其余电磁学书目；以本仓库各书 `notes/` 完整精洗版为底本，数值验证代码自主编写
+- 🧲 **电磁学精读第三条学习轨道**（`study_notes/em_electromagnetics_course/`，2026-12-04 启动）：从 Paul《Introduction to Electromagnetic Compatibility》精读起步（ch1-9 已完成：EMC 问题框架 + 法规限值体系 + 频域频谱分析 + 传输线 + 非理想器件 + 传导发射 + 天线 + 辐射发射 + 串扰），后续推进屏蔽/系统设计等章，再扩展至其余电磁学书目；以本仓库各书 `notes/` 完整精洗版为底本，数值验证代码自主编写
 - 💻 **350+ 个可运行的 Python 仿真程序**（覆盖传输线、天线、FDTD、FEM、散射、电力电子拓扑等）
 - 📊 **1,200+ 张科学图表**（由代码生成，非扫描件，展示电磁场分布、频响特性、史密斯圆图等）
 - 🤖 **多平台教材数字化技能**（`skills/textbook-digitizer/`）：平台中立的六阶段流水线，面向 OpenClaw / Claude Code / 飞书 Aily 等任意 AI agent 平台（OpenClaw 适配保留于 `openclaw_skills/`）
@@ -74,7 +74,7 @@ auto-textbook-processor/
 │       └── figures/               .svg 图表（代码可再生成）
 │   └── em_electromagnetics_course/    # 电磁学精读轨道（2026-12-04 起，进行中）
 │       ├── README.md              精读计划（Paul EMC 起步）与质量标准
-│       ├── notes/                 EM_paul_ch01-08… 精读笔记
+│       ├── notes/                 EM_paul_ch01-09… 精读笔记
 │       ├── code/                  数值验证代码（已运行验证）
 │       └── figures/               .svg 图表（代码可再生成）
 │
@@ -130,7 +130,7 @@ python study_notes/pozar/code/pozarch04_examples.py
 | 覆盖教材 | **27 本（电磁学）+ 电力电子学慕课轨道 + 电磁学精读轨道** |
 | Python 代码文件 | **350+ 个** |
 | 生成图表 | **1,200+ 张** |
-| 覆盖章节 | **342 章节（电磁学）+ 8 章（电力电子，2026-12-03 全部完成）+ 电磁学精读进行中（Paul EMC ch1-8，2026-12-04 起）** |
+| 覆盖章节 | **342 章节（电磁学）+ 8 章（电力电子，2026-12-03 全部完成）+ 电磁学精读进行中（Paul EMC ch1-9，2026-12-04 起）** |
 | 教材数字化技能 | **1 个（多平台版 + OpenClaw 适配）** |
 
 ---
