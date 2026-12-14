@@ -17,7 +17,8 @@ em_electromagnetics_course/
 │   ├── EM_paul_ch08_radiated.md          Paul ch8：辐射发射（CM/DM分解/差模回路面/共模导线/探头/抗扰模型/转移阻抗，含5处底本勘误）
 │   ├── EM_paul_ch09_crosstalk.md         Paul ch9：串扰（三导体线参数/弱耦合集总模型/NE-FE/时域导数模型/公共阻抗，含2处底本勘误+4项判决）
 │   ├── EM_paul_ch10_shielding.md         Paul ch10：屏蔽（屏蔽效能/吸收与反射损耗/多次反射修正/近场波阻抗/孔缝波导/转移阻抗，含5处底本勘误+4项判决）
-│   └── EM_paul_ch11_systemdesign.md      Paul ch11：系统设计（叠层/接地/去耦/滤波/线缆/ESD/电源/布线/机箱，含3处底本勘误+4项判决；Paul 收官）
+│   ├── EM_paul_ch11_systemdesign.md      Paul ch11：系统设计（叠层/接地/去耦/滤波/线缆/ESD/电源/布线/机箱，含3处底本勘误+4项判决；Paul 收官）
+│   └── EM_paul_master_index.md           Paul 全书总索引（收官整理：27处勘误总表+类型学+判决索引+工程视角串联）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -28,7 +29,8 @@ em_electromagnetics_course/
 │   ├── em_paul_ch08_radiated.py
 │   ├── em_paul_ch09_crosstalk.py
 │   ├── em_paul_ch10_shielding.py
-│   └── em_paul_ch11_systemdesign.py
+│   ├── em_paul_ch11_systemdesign.py
+│   └── em_paul_master_summary.py          收官统计：全书口径断言（7组）+ 勘误地图出图
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -59,7 +61,8 @@ em_electromagnetics_course/
     ├── em_paul_ch10_waveguide.svg     波导通风孔：截止频率与 27.3·l/d 衰减 + 蜂窝板（d=3mm/l=11mm → 100.1dB）
     ├── em_paul_ch11_via_inductance.svg 过孔电感判决：系数应为 μ0/2π=0.2 nH/mm（印刷式 1.3 差 7×，例值 1.2 nH 反而正确）
     ├── em_paul_ch11_decoupling.svg     去耦电容 |Z(f)|：SRF 决定有效上限（0.1µF 15.9 MHz）+ 底本频段口径对照
-    └── em_paul_ch11_filter_il.svg      L 型滤波插入损耗三式对照：印刷式低频端偏高 26.6 dB（R_L/Z_b → R_L/Z_c）
+    ├── em_paul_ch11_filter_il.svg      L 型滤波插入损耗三式对照：印刷式低频端偏高 26.6 dB（R_L/Z_b → R_L/Z_c）
+    └── em_paul_master_errata_map.svg   收官勘误地图：27 处按章按类堆叠（结构 12 / 量级 9 / 其他 6）
 ```
 
 ## 运行
@@ -76,6 +79,7 @@ python em_paul_ch08_radiated.py   # 同上，含 7 组断言（(8.12)/(8.16)系�
 python em_paul_ch09_crosstalk.py  # 同上，含 7 组断言（速度、排线Neumann自推+邻近5:1量化、地平面镜像恒等、勘误①主导判据反向、FEXT抵消双判决、时域峰值+CI交越、屏蔽式同轴极限）
 python em_paul_ch10_shielding.py  # 同上，含 7 组断言（常数复现+勘误③59.0dB差、M(0.1)=-11.84、R+A+M≡精确式≤0.1dB+独立级数等价、Z_w恒等式与边界合并、勘误①202vs141.7dB、界面系数不对称+勘误④、波导蜂窝100.1dB+表10.1自洽+Mumetal 52.7dB差）
 python em_paul_ch11_systemdesign.py # 同上，含 7 组断言（微带例反推铜厚、勘误①过孔系数7×、SRF分工、勘误②IL式两端皆错+闭式≡严格解、斜率20/40/混合区、ESD 24.2A+pigtail 10.8nH、stub量纲16.8mm+λ/20+地环79mV）
+python em_paul_master_summary.py    # 收官统计：含 7 组断言（章数/勘误27/分类12-9-6/笔记115.8KB/图30+代码11/日期连续/数值锚点），输出勘误地图
 ```
 
 ## 章节推进计划（Paul《Introduction to Electromagnetic Compatibility》2nd ed.）
