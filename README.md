@@ -1,6 +1,6 @@
 # 🔬 Auto-Textbook-Processor & Electromagnetism Notes
 
-> **27本电磁学经典教材的 Python 复现 · 电力电子学慕课数字化笔记 · 1,200+ 张科学图表 · 350+ 份可运行代码**
+> **27 本教材目录（电磁/微波/EMC）+ 3 个电力电子教材体系 = 合计 30 个教材体系 · 电力电子学慕课数字化笔记 · 1,200+ 张科学图表 · 350+ 份可运行代码**
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -22,7 +22,7 @@
 
 本项目是本人历时多年积累的**电磁场与微波技术**学习资源库，包含：
 
-- 📚 **27本电磁学经典教材**的系统性学习笔记（Markdown + LaTeX 公式）
+- 📚 **27 本教材目录**的系统性学习笔记（Markdown + LaTeX 公式，目录全清单见下）；另有 **3 个电力电子教材体系**（王兆安《电力电子技术》/ 陈坚《电力电子学》/ Kassakian《Principles of Power Electronics》）并入电力电子慕课轨道，教材体系合计 30
 - ⚡ **电力电子学第二条学习轨道**（`study_notes/pe_power_electronics_course/`）：依据哈工大/华中科大慕课大纲与王兆安《电力电子技术》等公开书目整理，公式自主推导、代码自主编写。**全 8 章已于 2026-12-03 完成**（器件→整流→逆变→DC-DC→AC-AC→PWM/软开关→驱动保护磁件→应用专题，收官章聚焦开关电源/电机驱动/新能源/工程机械电动化）
 - 🧲 **电磁学精读第三条学习轨道**（`study_notes/em_electromagnetics_course/`，2026-12-04 启动）：从 Paul《Introduction to Electromagnetic Compatibility》精读起步，**全 11 章已于 2026-12-13 完成**（EMC 问题框架 + 法规限值 + 频域频谱 + 传输线 + 非理想器件 + 传导发射 + 天线 + 辐射发射 + 串扰 + 屏蔽 + 系统设计，累计底本勘误 27 处均带数值证据；全书总索引与收官统计已产出（EM_paul_master_index.md + 勘误地图），下一轨道 Harrington《时谐电磁场》）；以本仓库各书 `notes/` 完整精洗版为底本，数值验证代码自主编写
 - 💻 **350+ 个可运行的 Python 仿真程序**（覆盖传输线、天线、FDTD、FEM、散射、电力电子拓扑等）
@@ -40,6 +40,10 @@
 | 微波技术 | 梁昌洪《简明微波》, 廖承恩《微波技术基础》 |
 | 经典电动力学 | Landau《Electrodynamics of Continuous Media》, 郭硕鸿《电动力学》 |
 | **电力电子学** | 王兆安《电力电子技术》（哈工大慕课体系）, 陈坚《电力电子学》（华中科大慕课体系）, Kassakian《Principles of Power Electronics》（MIT OCW） |
+| **电磁兼容** | Paul《Introduction to Electromagnetic Compatibility》（精读轨道底本）, Bogatin, zhang_emc, hemming |
+| **数值方法/散射** | Harrington《Time-Harmonic Electromagnetic Fields》（下一精读底本）, Tsang 散射, Chew, Sheng & Song |
+
+**27 本教材目录全清单**（`study_notes/` 下，2026-12-15 逐目录核验）：balanis, bogatin, bondeson, cheng, chew, collins, griffiths, guoshuohong, harrington, hemming, houle_sullivan, jackson, jin, kraus, landau, liangchanghong, liaochengeng, ludwig, paul_emc, pozar, razavi, sadiku, sheng_song, taflove, tsang_scattering, xiechufang, zhang_emc —— 另有 2 个课程轨道目录：`pe_power_electronics_course/`（全 8 章）、`em_electromagnetics_course/`（Paul 全 11 章收官）。历史版本（README_orig）的「29 本 / 314 章」为上游模板口径，与仓库实际目录数不符，以此处实测为准。
 
 ---
 
@@ -63,7 +67,7 @@ auto-textbook-processor/
 │   └── references/                # OCR/模板/审计参考
 │
 ├── study_notes/                   # 全部教材（按书名/课程分目录）
-│   ├── {book_name}/               # 27本电磁学教材
+│   ├── {book_name}/               # 27 本教材目录（含 paul_emc、harrington 等，全清单见「项目简介」）
 │   │   ├── notes/                 .md 中英双语笔记
 │   │   ├── code/                  .py 例题复现代码
 │   │   └── figures/               .png 科学图表（本地，未推送GitHub）
@@ -127,7 +131,7 @@ python study_notes/pozar/code/pozarch04_examples.py
 
 | 指标 | 数量 |
 |------|:----:|
-| 覆盖教材 | **27 本（电磁学）+ 电力电子学慕课轨道 + 电磁学精读轨道** |
+| 覆盖教材 | **27 本教材目录 + 3 个电力电子教材体系 = 30 个教材体系；另有 2 个课程轨道（电力电子慕课全 8 章 / 电磁学精读，Paul 收官、Harrington 待启）** |
 | Python 代码文件 | **350+ 个** |
 | 生成图表 | **1,200+ 张** |
 | 覆盖章节 | **342 章节（电磁学）+ 8 章（电力电子，2026-12-03 全部完成）+ 电磁学精读进行中（Paul EMC 全 11 章已完成 2026-12-13，下一轨道 Harrington）** |
