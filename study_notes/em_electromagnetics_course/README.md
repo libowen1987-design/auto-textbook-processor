@@ -19,7 +19,8 @@ em_electromagnetics_course/
 │   ├── EM_paul_ch10_shielding.md         Paul ch10：屏蔽（屏蔽效能/吸收与反射损耗/多次反射修正/近场波阻抗/孔缝波导/转移阻抗，含5处底本勘误+4项判决）
 │   ├── EM_paul_ch11_systemdesign.md      Paul ch11：系统设计（叠层/接地/去耦/滤波/线缆/ESD/电源/布线/机箱，含3处底本勘误+4项判决；Paul 收官）
 │   ├── EM_paul_master_index.md           Paul 全书总索引（收官整理：27处勘误总表+类型学+判决索引+工程视角串联）
-│   └── EM_harrington_ch01_fundamentals.md Harrington ch1：基本概念（六基本量/麦氏方程/本构/复功率/Debye，含4处底本勘误+4项判决）
+│   ├── EM_harrington_ch01_fundamentals.md Harrington ch1：基本概念（六基本量/麦氏方程/本构/复功率/Debye，含4处底本勘误+4项判决）
+│   └── EM_harrington_ch02_waves.md      Harrington ch2：波动学引论（亥姆霍兹方程/有耗介质/反射与Fresnel/传输线/波导/偶极子辐射，含4处底本勘误+5项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -32,7 +33,8 @@ em_electromagnetics_course/
 │   ├── em_paul_ch10_shielding.py
 │   ├── em_paul_ch11_systemdesign.py
 │   ├── em_paul_master_summary.py          收官统计：全书口径断言（7组）+ 勘误地图出图
-│   └── em_harrington_ch01_fundamentals.py Harrington ch1：判决4组（c/η0、σ/ωε分界、趋肤深度、Debye）+ 勘误4处数值证据
+│   ├── em_harrington_ch01_fundamentals.py Harrington ch1：判决4组（c/η0、σ/ωε分界、趋肤深度、Debye）+ 勘误4处数值证据
+│   └── em_harrington_ch02_waves.py      Harrington ch2：判决5组（α/β闭式≡复开方、功率守恒+λ/4匹配、Fresnel布鲁斯特角、WR-90、偶极子数值积分）+ 勘误4处数值证据
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -67,7 +69,10 @@ em_electromagnetics_course/
     ├── em_paul_master_errata_map.svg   收官勘误地图：27 处按章按类堆叠（结构 12 / 量级 9 / 其他 6）
     ├── em_harrington_ch01_sigma_omega_eps.svg σ/ωε 分界频率图：铜/海水/土壤/变压器油 + FR-4 tanδ 恒线（50 Hz–30 GHz 标注）
     ├── em_harrington_ch01_complex_power.svg   有耗平板功率守恒：净通量=耗散 2.286 mW + 勘误③底本式≡0 演示
-    └── em_harrington_ch01_debye.svg           水 Debye 弛豫 ε'/ε''：19.24 GHz 峰 + 2.45 GHz 微波加热点
+    ├── em_harrington_ch01_debye.svg           水 Debye 弛豫 ε'/ε''：19.24 GHz 峰 + 2.45 GHz 微波加热点
+    ├── em_harrington_ch02_alpha_beta_map.svg  α/k0、β/k0 随 σ/ωε 介质→导体全谱（log-log + 良导体渐近线 + FR-4/海水/铜工程点）
+    ├── em_harrington_ch02_reflection_brewster.svg air→FR-4 Fresnel 反射（布鲁斯特角64.5°）+ PEC 前驻波（λ/4首波腹）
+    └── em_harrington_ch02_dipole_rrad.svg     偶极子辐射电阻数值积分：半波73.1Ω✓、全波199Ω（标注底本90Ω勘误）
 ```
 
 ## 运行
@@ -86,6 +91,7 @@ python em_paul_ch10_shielding.py  # 同上，含 7 组断言（常数复现+勘�
 python em_paul_ch11_systemdesign.py # 同上，含 7 组断言（微带例反推铜厚、勘误①过孔系数7×、SRF分工、勘误②IL式两端皆错+闭式≡严格解、斜率20/40/混合区、ESD 24.2A+pigtail 10.8nH、stub量纲16.8mm+λ/20+地环79mV）
 python em_paul_master_summary.py    # 收官统计：含 7 组断言（章数/勘误27/分类12-9-6/笔记115.8KB/图30+代码11/日期连续/数值锚点），输出勘误地图
 python em_harrington_ch01_fundamentals.py # Harrington ch1：含 8 组断言（c/η0口径、σ/ωε分界频率、趋肤深度、Debye峰、勘误①Ω²量纲、勘误②点积≡0、勘误③实部矛盾、勘误④α两倍）
+python em_harrington_ch02_waves.py     # Harrington ch2：含 12 处断言（α/β闭式6工况、低耗/良导体近似界、界面功率守恒、λ/4匹配Γ≈0、布鲁斯特角、WR-90 fc+vp·vg、半波73Ω/全波199Ω、D=1.5/1.64、勘误①2/k、勘误②差η0倍、勘误③、勘误④Neumann）
 ```
 
 ## 章节推进计划（Paul《Introduction to Electromagnetic Compatibility》2nd ed.）
@@ -110,7 +116,8 @@ python em_harrington_ch01_fundamentals.py # Harrington ch1：含 8 组断言（c
 | 序 | 章节 | 状态 |
 |----|------|------|
 | 01 | 基本概念（六基本量、麦氏方程、本构、广义电流、复功率、Debye） | ✅（2026-12-15，4 处底本勘误） |
-| 02 | 波导论（均匀平面波、有耗介质、Fresnel 反射） | ⏳ |
+| 02 | 波动学引论（亥姆霍兹方程、有耗介质、反射与Fresnel、传输线、波导、偶极子辐射） | ✅（2026-12-16，4 处底本勘误 + 5 项判决） |
+| 03 | 定理与概念（对偶、唯一性、等效原理、互易、矩量法地基） | ⏳ |
 
 后续轨道：Harrington 全书 → Taflove FDTD → Jin FEM → Pozar/梁昌洪 微波工程。
 
@@ -122,5 +129,5 @@ python em_harrington_ch01_fundamentals.py # Harrington ch1：含 8 组断言（c
 ## 主要参考来源
 
 - Paul, Clayton R.《Introduction to Electromagnetic Compatibility》2nd ed., Wiley 2006（精读底本为本仓库 `study_notes/paul_emc/notes/` 完整精洗版笔记）
-- Harrington, Roger F.《Time-Harmonic Electromagnetic Fields》, IEEE Press（精读底本为本仓库 `study_notes/harrington/notes/` 精洗版与双语全书版；ch1 精洗版止于 §1-5，§1-6～§1-11 以双语全书版为准）
+- Harrington, Roger F.《Time-Harmonic Electromagnetic Fields》, IEEE Press（精读底本为本仓库 `study_notes/harrington/notes/` 精洗版与双语全书版；ch1 精洗版止于 §1-5，§1-6～§1-11 以双语全书版为准；ch2 以双语全书版为准，其中 §2-8 在双语版缺失，标题序号自 §2-7 跳至 §2-9）
 - CISPR 16-1-2（LISN 规范）、FCC Part 15 Subpart B、MIL-STD-461E、IEC 61000-4 系列、CISPR 12/25、SAE J551/J1113（标准限值与测试方法描述以教材转述为准）
