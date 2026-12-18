@@ -21,7 +21,8 @@ em_electromagnetics_course/
 │   ├── EM_paul_master_index.md           Paul 全书总索引（收官整理：27处勘误总表+类型学+判决索引+工程视角串联）
 │   ├── EM_harrington_ch01_fundamentals.md Harrington ch1：基本概念（六基本量/麦氏方程/本构/复功率/Debye，含4处底本勘误+4项判决）
 │   ├── EM_harrington_ch02_waves.md      Harrington ch2：波动学引论（亥姆霍兹方程/有耗介质/反射与Fresnel/传输线/波导/偶极子辐射，含4处底本勘误+5项判决）
-│   └── EM_harrington_ch03_theorems.md   Harrington ch3：定理与概念（对偶/唯一性/等效原理/互易/感应定理/张量格林函数/积分方程/辐射场，含5处底本勘误+6项判决）
+│   ├── EM_harrington_ch03_theorems.md   Harrington ch3：定理与概念（对偶/唯一性/等效原理/互易/感应定理/张量格林函数/积分方程/辐射场，含5处底本勘误+6项判决）
+│   └── EM_harrington_ch04_plane_wave_functions.md Harrington ch4：平面波函数（分离变量/矩形与圆形波导模/平板波导色散/tee结与小孔耦合/带状线，含6处底本勘误+6项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -36,7 +37,8 @@ em_electromagnetics_course/
 │   ├── em_paul_master_summary.py          收官统计：全书口径断言（7组）+ 勘误地图出图
 │   ├── em_harrington_ch01_fundamentals.py Harrington ch1：判决4组（c/η0、σ/ωε分界、趋肤深度、Debye）+ 勘误4处数值证据
 │   ├── em_harrington_ch02_waves.py      Harrington ch2：判决5组（α/β闭式≡复开方、功率守恒+λ/4匹配、Fresnel布鲁斯特角、WR-90、偶极子数值积分）+ 勘误4处数值证据
-│   └── em_harrington_ch03_theorems.py   Harrington ch3：判决6组（互易48间距、对偶T²=-I/T⁴=I、PO系数2+镜像相消、索末菲渐近+Fraunhofer、PEC腔TE101反例、辐射场横向性）+ 勘误5处数值证据
+│   ├── em_harrington_ch03_theorems.py   Harrington ch3：判决6组（互易48间距、对偶T²=-I/T⁴=I、PO系数2+镜像相消、索末菲渐近+Fraunhofer、PEC腔TE101反例、辐射场横向性）+ 勘误5处数值证据
+│   └── em_harrington_ch04_plane_wave_functions.py Harrington ch4：判决6组（亥姆霍兹四阶残差、WR-90色散、圆波导根、平板导模计数、tee酉性、模式正交）+ 勘误6处数值证据（含FD带状线直接解）
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -77,7 +79,10 @@ em_electromagnetics_course/
     ├── em_harrington_ch02_dipole_rrad.svg     偶极子辐射电阻数值积分：半波73.1Ω✓、全波199Ω（标注底本90Ω勘误）
     ├── em_harrington_ch03_cavity_te101_counterexample.svg PEC腔TE101反例：无损介质唯一性证明缺口（场非零、麦氏残差2.8e-14、壁面切向E≤5.7e-16）
     ├── em_harrington_ch03_radiation_polarization_error.svg 辐射场横向性：N×r̂ 与横向投影 r̂×(N×r̂) 对比（底本3-85缺横向投影）
-    └── em_harrington_ch03_reciprocity.svg     互易定理数值验证：⟨a,b⟩=⟨b,a⟩，48间距0.3–5λ相对差≤0.000
+    ├── em_harrington_ch03_reciprocity.svg     互易定理数值验证：⟨a,b⟩=⟨b,a⟩，48间距0.3–5λ相对差≤0.000
+    ├── em_harrington_ch04_dispersion_wr90.svg WR-90 色散：β/λg/vp/vg/η_TE-η_TM 随频率（vp·vg=c² 恒等）
+    ├── em_harrington_ch04_slab_modes.svg      平板波导导模计数：分支枚举精确根数（floor(2V/π)+1）vs 底本式（恒高 n₁ 倍）
+    └── em_harrington_ch04_orthogonality_smatrix.svg 模式正交交叉功率矩阵（非对角≤1e-16）+ E/H tee S 矩阵酉性判决
 ```
 
 ## 运行
@@ -98,6 +103,7 @@ python em_paul_master_summary.py    # 收官统计：含 7 组断言（章数/�
 python em_harrington_ch01_fundamentals.py # Harrington ch1：含 8 组断言（c/η0口径、σ/ωε分界频率、趋肤深度、Debye峰、勘误①Ω²量纲、勘误②点积≡0、勘误③实部矛盾、勘误④α两倍）
 python em_harrington_ch02_waves.py     # Harrington ch2：含 12 处断言（α/β闭式6工况、低耗/良导体近似界、界面功率守恒、λ/4匹配Γ≈0、布鲁斯特角、WR-90 fc+vp·vg、半波73Ω/全波199Ω、D=1.5/1.64、勘误①2/k、勘误②差η0倍、勘误③、勘误④Neumann）
 python em_harrington_ch03_theorems.py  # Harrington ch3：含 10 处断言（互易48间距、对偶T²=-I/T⁴=I、PO系数2+镜像切向相消、索末菲渐近+Fraunhofer 2D²/λ、腔模麦氏残差/能量恒等/壁面切向场、勘误①-⑤数值证据）
+python em_harrington_ch04_plane_wave_functions.py # Harrington ch4：含 22 处断言（亥姆霍兹四阶残差、WR-90色散恒等、圆波导根、平板导模枚举、tee酉性、模式正交、勘误①-⑥数值证据）
 ```
 
 ## 章节推进计划（Paul《Introduction to Electromagnetic Compatibility》2nd ed.）
@@ -124,7 +130,8 @@ python em_harrington_ch03_theorems.py  # Harrington ch3：含 10 处断言（互
 | 01 | 基本概念（六基本量、麦氏方程、本构、广义电流、复功率、Debye） | ✅（2026-12-15，4 处底本勘误） |
 | 02 | 波动学引论（亥姆霍兹方程、有耗介质、反射与Fresnel、传输线、波导、偶极子辐射） | ✅（2026-12-16，4 处底本勘误 + 5 项判决） |
 | 03 | 定理与概念（对偶、唯一性、等效原理、互易、矩量法地基） | ✅（2026-12-17，5 处底本勘误 + 6 项判决） |
-| 04 | 平面波函数（Plane Wave Functions） | ⏳ |
+| 04 | 平面波函数（分离变量/波导模/色散/tee结/带状线） | ✅（2026-12-18，6 处底本勘误 + 6 项判决） |
+| 05 | 柱面波函数（Cylindrical Wave Functions） | ⏳ |
 
 后续轨道：Harrington 全书 → Taflove FDTD → Jin FEM → Pozar/梁昌洪 微波工程。
 
@@ -136,5 +143,5 @@ python em_harrington_ch03_theorems.py  # Harrington ch3：含 10 处断言（互
 ## 主要参考来源
 
 - Paul, Clayton R.《Introduction to Electromagnetic Compatibility》2nd ed., Wiley 2006（精读底本为本仓库 `study_notes/paul_emc/notes/` 完整精洗版笔记）
-- Harrington, Roger F.《Time-Harmonic Electromagnetic Fields》, IEEE Press（精读底本为本仓库 `study_notes/harrington/notes/` 精洗版与双语全书版；ch1 精洗版止于 §1-5，§1-6～§1-11 以双语全书版为准；ch2 以双语全书版为准，其中 §2-8 在双语版缺失，标题序号自 §2-7 跳至 §2-9；ch3 以双语全书版为准，其中 §3-4（叠加原理）与 §3-9（反应概念）在双语版缺失，标题序号自 §3-3 跳至 §3-5、自 §3-8 跳至 §3-10）
+- Harrington, Roger F.《Time-Harmonic Electromagnetic Fields》, IEEE Press（精读底本为本仓库 `study_notes/harrington/notes/` 精洗版与双语全书版；ch1 精洗版止于 §1-5，§1-6～§1-11 以双语全书版为准；ch2 以双语全书版为准，其中 §2-8 在双语版缺失，标题序号自 §2-7 跳至 §2-9；ch3 以双语全书版为准，其中 §3-4（叠加原理）与 §3-9（反应概念）在双语版缺失，标题序号自 §3-3 跳至 §3-5、自 §3-8 跳至 §3-10；ch4 以精洗版为准，文本截至 §4-8 带状线相速度公式，横向场符号按 e^{jωt} 口径）
 - CISPR 16-1-2（LISN 规范）、FCC Part 15 Subpart B、MIL-STD-461E、IEC 61000-4 系列、CISPR 12/25、SAE J551/J1113（标准限值与测试方法描述以教材转述为准）
