@@ -24,7 +24,8 @@ em_electromagnetics_course/
 │   ├── EM_harrington_ch03_theorems.md   Harrington ch3：定理与概念（对偶/唯一性/等效原理/互易/感应定理/张量格林函数/积分方程/辐射场，含5处底本勘误+6项判决）
 │   ├── EM_harrington_ch04_plane_wave_functions.md Harrington ch4：平面波函数（分离变量/矩形与圆形波导模/平板波导色散/tee结与小孔耦合/带状线，含6处底本勘误+6项判决）
 │   ├── EM_harrington_ch05_cylindrical_wave_functions.md Harrington ch5：柱面波函数（贝塞尔函数族/Hankel方向判决/圆波导根谱与壁衰减/圆腔TM010频率与Q/定向耦合器/介质杆单模条件，含6处底本勘误+6项判决）
-│   └── EM_harrington_ch06_spherical_wave_functions.md Harrington ch6：球面波函数（球贝塞尔函数族/平面波(-j)^n展开/球腔两族根谱与主模Q=28428.7/PEC球Mie全谱/赫兹偶极子/Chu极限，含12处底本勘误+7项判决）
+│   ├── EM_harrington_ch06_spherical_wave_functions.md Harrington ch6：球面波函数（球贝塞尔函数族/平面波(-j)^n展开/球腔两族根谱与主模Q=28428.7/PEC球Mie全谱/赫兹偶极子/Chu极限，含12处底本勘误+7项判决）
+│   └── EM_harrington_ch07_perturbational.md Harrington ch7：微扰法与变分法（简并2×2/非简并(7-12)(7-14)误差标度/瑞利商驻值/腔体介质微扰3/(εr+2)/正弦偶极子73.1Ω/波克林顿量纲/膜片Δk_c，含8处底本勘误+7项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -42,7 +43,8 @@ em_electromagnetics_course/
 │   ├── em_harrington_ch03_theorems.py   Harrington ch3：判决6组（互易48间距、对偶T²=-I/T⁴=I、PO系数2+镜像相消、索末菲渐近+Fraunhofer、PEC腔TE101反例、辐射场横向性）+ 勘误5处数值证据
 │   ├── em_harrington_ch04_plane_wave_functions.py Harrington ch4：判决6组（亥姆霍兹四阶残差、WR-90色散、圆波导根、平板导模计数、tee酉性、模式正交）+ 勘误6处数值证据（含FD带状线直接解）
 │   ├── em_harrington_ch05_cylindrical_wave_functions.py Harrington ch5：判决6组+附加1组（贝塞尔残差/恒等式/渐近式、Hankel方向相位斜率、根谱排序与简并、壁衰减因子、TM010频率/Q/轴向边界、耦合器sin²、LP01/LP11单模窗）+ 勘误6处数值证据
-│   └── em_harrington_ch06_spherical_wave_functions.py Harrington ch6：判决7组（球贝塞尔六性质、(-j)^n展开、球腔根谱归属与麦氏残差、主模Q 3D≡1D、PEC球Mie能量恒等/瑞利/光学/后向/光学定理、偶极子远场、Chu极限）+ 勘误12处数值证据
+│   ├── em_harrington_ch06_spherical_wave_functions.py Harrington ch6：判决7组（球贝塞尔六性质、(-j)^n展开、球腔根谱归属与麦氏残差、主模Q 3D≡1D、PEC球Mie能量恒等/瑞利/光学/后向/光学定理、偶极子远场、Chu极限）+ 勘误12处数值证据
+│   └── em_harrington_ch07_perturbational.py Harrington ch7：判决7组（简并2×2对角化、非简并误差α²/α³标度、瑞利商复步长驻值、同心介质球精确频移vs一阶、正弦偶极子R_rad=73.1Ω、Pocklington量纲、膜片Δk_c）+ 勘误8处数值证据
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -92,7 +94,10 @@ em_electromagnetics_course/
     ├── em_harrington_ch05_coupling_fiber.svg 定向耦合器 sin²(CL) 交换（L_c/2 仅 50%）+ 介质杆 LP01 根渐近 p01=2.4048
     ├── em_harrington_ch06_spherical_bessel_cavity.svg 球贝塞尔 j0/j1/j2/n0 + 球腔特征根标注（主模 (xj1)'=0 @2.7437 / j1=0 @4.4934）
     ├── em_harrington_ch06_mie_pec.svg PEC 球消光效率（瑞利律(10/3)x⁴ → 光学区 Q→2）+ 后向散射（仅含 (-1)^n 级数收敛到 πa²）
-    └── em_harrington_ch06_dipole_chu.svg 赫兹偶极子远场方向图 |sinθ| + 小天线 Chu 极限（完整式 1/(ka)³+1/(ka) vs 底本式）
+    ├── em_harrington_ch06_dipole_chu.svg 赫兹偶极子远场方向图 |sinθ| + 小天线 Chu 极限（完整式 1/(ka)³+1/(ka) vs 底本式）
+    ├── em_harrington_ch07_degenerate_variational.svg 简并2×2两态分裂（±|V12|）vs 底本对角元直线 + 误差标度双对数（斜率2.00/3.00/1.89/1.03）
+    ├── em_harrington_ch07_cavity_perturbation.svg 同心介质球精确频移 vs 含3/(εr+2)一阶式 vs 底本式 + 精确/底本比值随εr
+    └── em_harrington_ch07_dipole_rad.svg 正弦电流分布（中心为最大值）+ R_rad随L/λ（λ/2命中73.1Ω，近λ发散已截断）
 ```
 
 ## 运行
@@ -116,6 +121,7 @@ python em_harrington_ch03_theorems.py  # Harrington ch3：含 10 处断言（互
 python em_harrington_ch04_plane_wave_functions.py # Harrington ch4：含 22 处断言（亥姆霍兹四阶残差、WR-90色散恒等、圆波导根、平板导模枚举、tee酉性、模式正交、勘误①-⑥数值证据）
 python em_harrington_ch05_cylindrical_wave_functions.py # Harrington ch5：含 33 处断言（贝塞尔残差9.2e-9、渐近式1e4点、Hankel相位斜率±1.0003、根谱排序+3.8317简并、壁衰减因子√(1-(fc/f)²)、TM010频率0.3827c/a+Q=18122三式互证、TE轴向sin→cos、耦合器L_c/2=50%、LP01根→2.4048、LP11截止2.405、勘误①-⑥数值证据）
 python em_harrington_ch06_spherical_wave_functions.py # Harrington ch6：含 41 处断言（球贝塞尔定义/递推/朗斯基/渐近/方程残差、(-j)^n展开2.5e-16vs(-1)^n=1.0、球腔两族根+主模2.743707+麦氏残差2.6e-6+PEC边界3.9e-17、主模Q=28428.7 3D≡1D（We=Wm严格）、Mie朗斯基|W+j|9.5e-15+能量恒等+瑞利x⁴比16.0012+光学区Q→2.01/2.00+后向(-1)^n收敛0.996/1.000+光学定理0差、偶极子P积分6.7e-16+R_rad=80π²、Chu 1/(ka)³+1/(ka)、勘误①-⑫数值证据）
+python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言（简并分裂2.236068+基变换1.3e-15+对角元残差λ|V12|、误差斜率2.002/3.001/2.001、瑞利商dF=-8.2e-10 vs dG=7.07、同心球xa0=2.7437072700+4组εr精确/一阶/底本对照+ρ³系数0.992-1.000、R_rad(λ/2)=73.080Ω+底本Z_in=-j188.37Ω、Pocklington Ω/m量纲+Z_s→0发散、膜片Δk_c=+13.1762 vs -0.0319（412.9×）、勘误①-⑧数值证据）
 ```
 
 ## 章节推进计划（Paul《Introduction to Electromagnetic Compatibility》2nd ed.）
@@ -145,7 +151,8 @@ python em_harrington_ch06_spherical_wave_functions.py # Harrington ch6：含 41 
 | 04 | 平面波函数（分离变量/波导模/色散/tee结/带状线） | ✅（2026-12-18，6 处底本勘误 + 6 项判决） |
 | 05 | 柱面波函数（Cylindrical Wave Functions） | ✅（2026-12-19，6 处底本勘误 + 6 项判决 + 附加判决 1 组） |
 | 06 | 球面波函数（Spherical Wave Functions） | ✅（2026-12-20，12 处底本勘误 + 7 项判决） |
-| 07 | 微扰法（Perturbational Methods） | ⏳ |
+| 07 | 微扰法（Perturbational Methods） | ✅（2026-12-21，8 处底本勘误 + 7 项判决） |
+| 08 | 微波网络（Microwave Networks） | ⏳ |
 
 后续轨道：Harrington 全书 → Taflove FDTD → Jin FEM → Pozar/梁昌洪 微波工程。
 
@@ -157,5 +164,5 @@ python em_harrington_ch06_spherical_wave_functions.py # Harrington ch6：含 41 
 ## 主要参考来源
 
 - Paul, Clayton R.《Introduction to Electromagnetic Compatibility》2nd ed., Wiley 2006（精读底本为本仓库 `study_notes/paul_emc/notes/` 完整精洗版笔记）
-- Harrington, Roger F.《Time-Harmonic Electromagnetic Fields》, IEEE Press（精读底本为本仓库 `study_notes/harrington/notes/` 精洗版与双语全书版；ch1 精洗版止于 §1-5，§1-6～§1-11 以双语全书版为准；ch2 以双语全书版为准，其中 §2-8 在双语版缺失，标题序号自 §2-7 跳至 §2-9；ch3 以双语全书版为准，其中 §3-4（叠加原理）与 §3-9（反应概念）在双语版缺失，标题序号自 §3-3 跳至 §3-5、自 §3-8 跳至 §3-10；ch4 以精洗版为准，文本截至 §4-8 带状线相速度公式，横向场符号按 e^{jωt} 口径；ch5 以精洗版为准，§5-5/§5-6/§5-7 存在双反斜杠 LaTeX 转写伪影（引用时已还原），§5-4 未做数值验证；Hankel 辐射方向按 e^{jωt} 口径相位斜率判据重定；ch6 以精洗版为准（pp.299–380），双反斜杠伪影引用时已还原，§6-3 英文版与中文版散射场结构自相矛盾（英文版 a_n 式分子≡分母、a/b 交叉），光学定理与后向散射均按 e^{jωt} 口径带负号重推）
+- Harrington, Roger F.《Time-Harmonic Electromagnetic Fields》, IEEE Press（精读底本为本仓库 `study_notes/harrington/notes/` 精洗版与双语全书版；ch1 精洗版止于 §1-5，§1-6～§1-11 以双语全书版为准；ch2 以双语全书版为准，其中 §2-8 在双语版缺失，标题序号自 §2-7 跳至 §2-9；ch3 以双语全书版为准，其中 §3-4（叠加原理）与 §3-9（反应概念）在双语版缺失，标题序号自 §3-3 跳至 §3-5、自 §3-8 跳至 §3-10；ch4 以精洗版为准，文本截至 §4-8 带状线相速度公式，横向场符号按 e^{jωt} 口径；ch5 以精洗版为准，§5-5/§5-6/§5-7 存在双反斜杠 LaTeX 转写伪影（引用时已还原），§5-4 未做数值验证；Hankel 辐射方向按 e^{jωt} 口径相位斜率判据重定；ch6 以精洗版为准（pp.299–380），双反斜杠伪影引用时已还原，§6-3 英文版与中文版散射场结构自相矛盾（英文版 a_n 式分子≡分母、a/b 交叉），光学定理与后向散射均按 e^{jωt} 口径带负号重推；ch7 以精洗版为准（pp.401–500，15742 B / 9 小节），双反斜杠伪影遍布全章（§7-7/§7-9 尤甚），§7-3 标题为「非简并微扰」却承载波导膜片应用式、§7-7 标题为「S 参数变分原理」却在开头插入腔体微扰式（引用按实际所在小节标注）；腔体微扰一阶式按偶极极化率 3/(εr+2) 与负号重推，正弦偶极子 R_rad 按远场坡印廷积分 η0k²/(16π)∫sin³θ|Int|²dθ 复算）
 - CISPR 16-1-2（LISN 规范）、FCC Part 15 Subpart B、MIL-STD-461E、IEC 61000-4 系列、CISPR 12/25、SAE J551/J1113（标准限值与测试方法描述以教材转述为准）
