@@ -26,7 +26,8 @@ em_electromagnetics_course/
 │   ├── EM_harrington_ch05_cylindrical_wave_functions.md Harrington ch5：柱面波函数（贝塞尔函数族/Hankel方向判决/圆波导根谱与壁衰减/圆腔TM010频率与Q/定向耦合器/介质杆单模条件，含6处底本勘误+6项判决）
 │   ├── EM_harrington_ch06_spherical_wave_functions.md Harrington ch6：球面波函数（球贝塞尔函数族/平面波(-j)^n展开/球腔两族根谱与主模Q=28428.7/PEC球Mie全谱/赫兹偶极子/Chu极限，含12处底本勘误+7项判决）
 │   ├── EM_harrington_ch07_perturbational.md Harrington ch7：微扰法与变分法（简并2×2/非简并(7-12)(7-14)误差标度/瑞利商驻值/腔体介质微扰3/(εr+2)/正弦偶极子73.1Ω/波克林顿量纲/膜片Δk_c，含8处底本勘误+7项判决）
-│   └── EM_harrington_ch08_microwave_networks.md Harrington ch8：微波网络（S 参数功率归一/幺正-互易-无源三判据分离/魔T酉性/膜片电抗零点与量纲/缝隙 G-Y0/参考面平移，含7处底本勘误+6项判决）
+│   ├── EM_harrington_ch08_microwave_networks.md Harrington ch8：微波网络（S 参数功率归一/幺正-互易-无源三判据分离/魔T酉性/膜片电抗零点与量纲/缝隙 G-Y0/参考面平移，含7处底本勘误+6项判决）
+│   └── EM_pozar_ch05_impedance_matching.md Pozar ch5：阻抗匹配与调谐（L型8拓扑仅2可行/单双枝节/双枝节禁区圆心-半径闭式/λ4变换器VSWR≤2带宽/指数锥零陷，含5处底本勘误+5项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -46,7 +47,8 @@ em_electromagnetics_course/
 │   ├── em_harrington_ch05_cylindrical_wave_functions.py Harrington ch5：判决6组+附加1组（贝塞尔残差/恒等式/渐近式、Hankel方向相位斜率、根谱排序与简并、壁衰减因子、TM010频率/Q/轴向边界、耦合器sin²、LP01/LP11单模窗）+ 勘误6处数值证据
 │   ├── em_harrington_ch06_spherical_wave_functions.py Harrington ch6：判决7组（球贝塞尔六性质、(-j)^n展开、球腔根谱归属与麦氏残差、主模Q 3D≡1D、PEC球Mie能量恒等/瑞利/光学/后向/光学定理、偶极子远场、Chu极限）+ 勘误12处数值证据
 │   ├── em_harrington_ch07_perturbational.py Harrington ch7：判决7组（简并2×2对角化、非简并误差α²/α³标度、瑞利商复步长驻值、同心介质球精确频移vs一阶、正弦偶极子R_rad=73.1Ω、Pocklington量纲、膜片Δk_c）+ 勘误8处数值证据
-│   └── em_harrington_ch08_microwave_networks.py Harrington ch8：42 条断言（闭式S≡电路解/功率波无½/环行器vs衰减器/魔T酉性1.000/膜片零点与量纲/缝隙G-Y0与g=2/参考面平移）+ 勘误7处数值证据
+│   ├── em_harrington_ch08_microwave_networks.py Harrington ch8：42 条断言（闭式S≡电路解/功率波无½/环行器vs衰减器/魔T酉性1.000/膜片零点与量纲/缝隙G-Y0与g=2/参考面平移）+ 勘误7处数值证据
+│   └── em_pozar_ch05_impedance_matching.py Pozar ch5：65 条断言（L型正解反解/单枝节d扫根/双枝节门槛g≤1+cot²θ+禁区圆/λ4带宽tan²θ*=2r−5+2/r/指数锥sinc闭式）+ 勘误5处数值证据 + 3 张配图
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -102,7 +104,10 @@ em_electromagnetics_course/
     ├── em_harrington_ch07_dipole_rad.svg 正弦电流分布（中心为最大值）+ R_rad随L/λ（λ/2命中73.1Ω，近λ发散已截断）
     ├── em_harrington_ch08_iris_reactance.svg 膜片电抗：感性侧底本(d=a/2归零、d→a发散)vs正解单调 + 容性侧无量纲系数 vs B/Y0
     ├── em_harrington_ch08_magic_tee.svg 魔T的|S|热图（底本/正解）+ 各列功率和（0.5 vs 1.0）
-    └── em_harrington_ch08_slot_conductance.svg 宽壁纵缝 G/Y0 随缝宽（d=1mm→0.160，匹配需6.24mm）+ 电纳调零后VSWR
+    ├── em_harrington_ch08_slot_conductance.svg 宽壁纵缝 G/Y0 随缝宽（d=1mm→0.160，匹配需6.24mm）+ 电纳调零后VSWR
+    ├── em_pozar_ch05_lsection.svg L型匹配：底本 X/Z0=r/Q vs 正解 Q + 按底本值装出的 VSWR（r=2→2.618）
+    ├── em_pozar_ch05_double_stub.svg 双枝节禁区（Γ 面）：λ/8 圆心(0,-0.667)r=0.333 / λ/4 圆心(0.5,0)r=0.5 / 3λ/8 圆心(0,0.667)r=0.333
+    └── em_pozar_ch05_transformer.svg λ/4 变换器 |Γ|–f/f0（带宽 200%/62.5%/32.0%）+ 指数锥 βL=nπ 零陷
 ```
 
 ## 运行
@@ -127,6 +132,7 @@ python em_harrington_ch04_plane_wave_functions.py # Harrington ch4：含 22 处�
 python em_harrington_ch05_cylindrical_wave_functions.py # Harrington ch5：含 33 处断言（贝塞尔残差9.2e-9、渐近式1e4点、Hankel相位斜率±1.0003、根谱排序+3.8317简并、壁衰减因子√(1-(fc/f)²)、TM010频率0.3827c/a+Q=18122三式互证、TE轴向sin→cos、耦合器L_c/2=50%、LP01根→2.4048、LP11截止2.405、勘误①-⑥数值证据）
 python em_harrington_ch06_spherical_wave_functions.py # Harrington ch6：含 41 处断言（球贝塞尔定义/递推/朗斯基/渐近/方程残差、(-j)^n展开2.5e-16vs(-1)^n=1.0、球腔两族根+主模2.743707+麦氏残差2.6e-6+PEC边界3.9e-17、主模Q=28428.7 3D≡1D（We=Wm严格）、Mie朗斯基|W+j|9.5e-15+能量恒等+瑞利x⁴比16.0012+光学区Q→2.01/2.00+后向(-1)^n收敛0.996/1.000+光学定理0差、偶极子P积分6.7e-16+R_rad=80π²、Chu 1/(ka)³+1/(ka)、勘误①-⑫数值证据）
 python em_harrington_ch08_microwave_networks.py # Harrington ch8：含 42 处断言（闭式S≡共节点电路解1.1e-16、纯电纳吸收0且|a|²−|b|²≡Re(ΣVI*)、环行器酉不对称‖S−Sᵀ‖=1.0、衰减器对称不酉eig(I−S†S)=0.75、魔T底本残差1.0000/正解0、感性膜片底本d=a/2归零+d→a发散2.3×10³Ω、容性膜片0.622无量纲+半开即0、缝隙G/Y0(1mm)=0.160+匹配6.235mm+g=2半功率、参考面平移4.4e-16、勘误①-⑦数值证据）
+python em_pozar_ch05_impedance_matching.py # Pozar ch5：含 65 处断言（L型反解14/单枝节21/双枝节10/λ4带宽12/指数锥8；含双枝节禁区圆解析几何；脚本末段另出 3 张图）
 python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言（简并分裂2.236068+基变换1.3e-15+对角元残差λ|V12|、误差斜率2.002/3.001/2.001、瑞利商dF=-8.2e-10 vs dG=7.07、同心球xa0=2.7437072700+4组εr精确/一阶/底本对照+ρ³系数0.992-1.000、R_rad(λ/2)=73.080Ω+底本Z_in=-j188.37Ω、Pocklington Ω/m量纲+Z_s→0发散、膜片Δk_c=+13.1762 vs -0.0319（412.9×）、勘误①-⑧数值证据）
 ```
 
@@ -162,7 +168,12 @@ python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言�
 
 后续轨道：Harrington 全书 → Taflove FDTD → Jin FEM → Pozar/梁昌洪 微波工程。
 
-> 底本探测（2026-12-22）：`study_notes/harrington/notes/` 精洗版到 **ch08 为止**（ch01–ch08 共 8 个 + 3 个汇总文件），无 ch09。下一轮先探测 ch09 是否入库，未入库则转 Taflove/Jin/Pozar，不虚构章节标题。
+> 底本探测（2026-12-22）：`study_notes/harrington/notes/` 精洗版与双语全书版均到 **ch08 为止**（无 ch09），据此转书，不虚构章节标题。
+## 章节推进计划（Pozar《Microwave Engineering》4e，自 2026-12-23 起）
+| 序 | 章节 | 状态 |
+|----|------|------|
+| 05 | 阻抗匹配与调谐（L 型/单枝节/双枝节/λ4 变换器/渐变线） | ✅（2026-12-23，5 处底本勘误 + 5 项判决） |
+底本为 `study_notes/pozar/notes/pozarch05_impedance_matching.md`（4222 字符摘编体，无推导链），公式按待验命题处理。
 
 ## 质量标准（对齐 textbook-digitizer 审计）
 
