@@ -28,7 +28,8 @@ em_electromagnetics_course/
 │   ├── EM_harrington_ch07_perturbational.md Harrington ch7：微扰法与变分法（简并2×2/非简并(7-12)(7-14)误差标度/瑞利商驻值/腔体介质微扰3/(εr+2)/正弦偶极子73.1Ω/波克林顿量纲/膜片Δk_c，含8处底本勘误+7项判决）
 │   ├── EM_harrington_ch08_microwave_networks.md Harrington ch8：微波网络（S 参数功率归一/幺正-互易-无源三判据分离/魔T酉性/膜片电抗零点与量纲/缝隙 G-Y0/参考面平移，含7处底本勘误+6项判决）
 │   ├── EM_pozar_ch05_impedance_matching.md Pozar ch5：阻抗匹配与调谐（L型8拓扑仅2可行/单双枝节/双枝节禁区圆心-半径闭式/λ4变换器VSWR≤2带宽/指数锥零陷，含5处底本勘误+5项判决）
-│   └── EM_pozar_ch06_microwave_resonators.md Pozar ch6：微波谐振器（串联/并联RLC Q三式与BW/短路λ2近谐振倒数勘误/λ4半值/TE101闭式≡自导壁积分/Q与V-S比±13%/圆腔TE011≡TM111全a/d简并/介质腔Itoh-Rudokas乘式勘误/铁氧体γ与YIG Q/耦合β与双口实测带宽，含5处底本勘误+6项判决）
+│   ├── EM_pozar_ch06_microwave_resonators.md Pozar ch6：微波谐振器（串联/并联RLC Q三式与BW/短路λ2近谐振倒数勘误/λ4半值/TE101闭式≡自导壁积分/Q与V-S比±13%/圆腔TE011≡TM111全a/d简并/介质腔Itoh-Rudokas乘式勘误/铁氧体γ与YIG Q/耦合β与双口实测带宽，含5处底本勘误+6项判决）
+│   └── EM_pozar_ch07_power_dividers_couplers.md Pozar ch7：功分器、定向耦合器与滤波器（三端口无损互易不可全匹配/T型与电阻分器/Wilkinson奇偶模与不等分K²及Z0K端口前提/支线耦合器/环形混合单符号病灶/平行耦合线C↔k与相位/Lange，含9处底本勘误+6项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -50,7 +51,8 @@ em_electromagnetics_course/
 │   ├── em_harrington_ch07_perturbational.py Harrington ch7：判决7组（简并2×2对角化、非简并误差α²/α³标度、瑞利商复步长驻值、同心介质球精确频移vs一阶、正弦偶极子R_rad=73.1Ω、Pocklington量纲、膜片Δk_c）+ 勘误8处数值证据
 │   ├── em_harrington_ch08_microwave_networks.py Harrington ch8：42 条断言（闭式S≡电路解/功率波无½/环行器vs衰减器/魔T酉性1.000/膜片零点与量纲/缝隙G-Y0与g=2/参考面平移）+ 勘误7处数值证据
 │   ├── em_pozar_ch05_impedance_matching.py Pozar ch5：65 条断言（L型正解反解/单枝节d扫根/双枝节门槛g≤1+cot²θ+禁区圆/λ4带宽tan²θ*=2r−5+2/r/指数锥sinc闭式）+ 勘误5处数值证据 + 3 张配图
-│   └── em_pozar_ch06_microwave_resonators.py Pozar ch6：66 条断言（RLC Q三式与BW/短路λ2与λ4与开路λ2导数法测Q/TE101场结构壁积分≡闭式2.7e-10与Q∝√s/圆腔Bessel 12格核验与TE011≡TM111/介质腔Itoh-Rudokas恒等与铁氧体μκ/耦合β与双口实测BW）+ 勘误5处数值证据 + 3 张配图
+│   ├── em_pozar_ch06_microwave_resonators.py Pozar ch6：66 条断言（RLC Q三式与BW/短路λ2与λ4与开路λ2导数法测Q/TE101场结构壁积分≡闭式2.7e-10与Q∝√s/圆腔Bessel 12格核验与TE011≡TM111/介质腔Itoh-Rudokas恒等与铁氧体μκ/耦合β与双口实测BW）+ 勘误5处数值证据 + 3 张配图
+│   └── em_pozar_ch07_power_dividers_couplers.py Pozar ch7：103 条断言（判1 三端口定理与T型20 / 判2 Wilkinson 21 / 判3 支线耦合器14 / 判4 环形混合18 / 判5 耦合线18 / 判6 例题与det审计12）+ 勘误9处数值证据 + 3 张配图
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -112,7 +114,10 @@ em_electromagnetics_course/
     ├── em_pozar_ch05_transformer.svg λ/4 变换器 |Γ|–f/f0（带宽 200%/62.5%/32.0%）+ 指数锥 βL=nπ 零陷
     ├── em_pozar_ch06_rlc_q.svg 串联RLC谐振：一阶半功率点 f/f0=1±1/(2Q)（P=0.494/0.506）+ Q定义值与实测值 y=x
     ├── em_pozar_ch06_cavity_q.svg 矩形腔 Q_c–d/a（WR-90 虚线 d/a=1.1514，Q 峰 7838）+ 圆腔 TE011 vs TM111 全 a/d 重合（Δf/f<1e-12）
-    └── em_pozar_ch06_resonator_coupling.svg 短路λ/2 |Z_in|：正解 0.5Ω vs 底本 5000Ω（10⁴ 差）+ |S11(ω0)|–β V 形与 QL/Q0
+    ├── em_pozar_ch06_resonator_coupling.svg 短路λ/2 |Z_in|：正解 0.5Ω vs 底本 5000Ω（10⁴ 差）+ |S11(ω0)|–β V 形与 QL/Q0
+    ├── em_pozar_ch07_wilkinson.svg 等分Wilkinson（臂70.71Ω/R=100Ω）：|S11|@f0=−314.8dB（机器精度）、S21/S31恒−3.01dB、S32隔离零陷；右：功率分配P(K)与不等分K=2（0.80/0.20）
+    ├── em_pozar_ch07_branchline_ratrace.svg 支线耦合器 vs 环形混合：RL≥20dB带宽 10.48% / 32.22%；右：环行Σ/Δ/隔离口全扫（隔离口在f0深零）
+    └── em_pozar_ch07_coupled_line.svg 平行耦合线 C(f) 与 11dB 门限两次穿越 → |ΔC|≤1dB 带宽 62.68%（0.687–1.313）；六族输出隔离对比（T/电阻 −6.02dB，其余机器精度）
 ```
 
 ## 运行
@@ -139,6 +144,7 @@ python em_harrington_ch06_spherical_wave_functions.py # Harrington ch6：含 41 
 python em_harrington_ch08_microwave_networks.py # Harrington ch8：含 42 处断言（闭式S≡共节点电路解1.1e-16、纯电纳吸收0且|a|²−|b|²≡Re(ΣVI*)、环行器酉不对称‖S−Sᵀ‖=1.0、衰减器对称不酉eig(I−S†S)=0.75、魔T底本残差1.0000/正解0、感性膜片底本d=a/2归零+d→a发散2.3×10³Ω、容性膜片0.622无量纲+半开即0、缝隙G/Y0(1mm)=0.160+匹配6.235mm+g=2半功率、参考面平移4.4e-16、勘误①-⑦数值证据）
 python em_pozar_ch05_impedance_matching.py # Pozar ch5：含 65 处断言（L型反解14/单枝节21/双枝节10/λ4带宽12/指数锥8；含双枝节禁区圆解析几何；脚本末段另出 3 张图）
 python em_pozar_ch06_microwave_resonators.py # Pozar ch6：含 66 处断言（判1 RLC17/判2 传输线11/判3 矩形腔10/判4 圆腔9/判5 介质腔铁氧体12/判6 耦合7；脚本末段另出 3 张图）
+python em_pozar_ch07_power_dividers_couplers.py # Pozar ch7：含 103 处断言（判1 三端口定理与T型20/判2 Wilkinson21/判3 支线耦合器14/判4 环形混合18/判5 耦合线18/判6 例题与det审计12；脚本末段另出 3 张图）
 python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言（简并分裂2.236068+基变换1.3e-15+对角元残差λ|V12|、误差斜率2.002/3.001/2.001、瑞利商dF=-8.2e-10 vs dG=7.07、同心球xa0=2.7437072700+4组εr精确/一阶/底本对照+ρ³系数0.992-1.000、R_rad(λ/2)=73.080Ω+底本Z_in=-j188.37Ω、Pocklington Ω/m量纲+Z_s→0发散、膜片Δk_c=+13.1762 vs -0.0319（412.9×）、勘误①-⑧数值证据）
 ```
 
@@ -180,7 +186,8 @@ python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言�
 |----|------|------|
 | 05 | 阻抗匹配与调谐（L 型/单枝节/双枝节/λ4 变换器/渐变线） | ✅（2026-12-23，5 处底本勘误 + 5 项判决） |
 | 06 | 微波谐振器（RLC 品质因数/传输线谐振器/矩形与圆腔/介质腔/铁氧体/耦合） | ✅（2026-12-24，5 处底本勘误 + 6 项判决） |
-底本为 `study_notes/pozar/notes/pozarch05_impedance_matching.md`（4222 字符摘编体，无推导链），公式按待验命题处理；ch6 底本 `pozarch06_microwave_resonators.md`（11703 字符 / 16730 B，同为摘编体，其自带「量纲检查已通过」审计记录只保证量纲、不保证数值）。
+| 07 | 功分器、定向耦合器与滤波器（T型/电阻分器/Wilkinson/支线/环形混合/平行耦合线/Lange） | ✅（2026-12-25，9 处底本勘误 + 6 项判决） |
+底本为 `study_notes/pozar/notes/pozarch05_impedance_matching.md`（4222 字符摘编体，无推导链），公式按待验命题处理；ch6 底本 `pozarch06_microwave_resonators.md`（11703 字符 / 16730 B，同为摘编体，其自带「量纲检查已通过」审计记录只保证量纲、不保证数值）。 ch7 底本 `pozarch07_power_dividers_couplers.md`（13654 B / 445 行，§7.1–§7.8 + Example 7.1–7.7 + 关键公式与检查表，同为摘编体；其自带「所有无耗 S 矩阵 det=1」审计记录被本轮判 6 以两路/三路 T 的 −1、Wilkinson 的 0 直接推翻）。
 
 ## 质量标准（对齐 textbook-digitizer 审计）
 
