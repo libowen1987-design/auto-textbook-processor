@@ -80,7 +80,7 @@ auto-textbook-processor/
 │       ├── README.md              精读计划（Paul EMC 起步）与质量标准
 │       ├── notes/                 EM_paul_ch01-11… 精读笔记 + 全书总索引（Paul 收官）
 │       ├── code/                  数值验证代码（已运行验证，含收官统计脚本）
-│       └── figures/               64 张 .svg 图表（代码可再生成）
+│       └── figures/               67 张 .svg 图表（代码可再生成）
 │
 ├── assets/                        # 项目资产
 │   ├── sponsor_alipay_qr.png      # 支付宝赞赏码
