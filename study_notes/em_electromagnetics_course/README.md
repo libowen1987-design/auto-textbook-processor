@@ -30,7 +30,8 @@ em_electromagnetics_course/
 │   ├── EM_pozar_ch05_impedance_matching.md Pozar ch5：阻抗匹配与调谐（L型8拓扑仅2可行/单双枝节/双枝节禁区圆心-半径闭式/λ4变换器VSWR≤2带宽/指数锥零陷，含5处底本勘误+5项判决）
 │   ├── EM_pozar_ch06_microwave_resonators.md Pozar ch6：微波谐振器（串联/并联RLC Q三式与BW/短路λ2近谐振倒数勘误/λ4半值/TE101闭式≡自导壁积分/Q与V-S比±13%/圆腔TE011≡TM111全a/d简并/介质腔Itoh-Rudokas乘式勘误/铁氧体γ与YIG Q/耦合β与双口实测带宽，含5处底本勘误+6项判决）
 │   ├── EM_pozar_ch07_power_dividers_couplers.md Pozar ch7：功分器、定向耦合器与滤波器（三端口无损互易不可全匹配/T型与电阻分器/Wilkinson奇偶模与不等分K²及Z0K端口前提/支线耦合器/环形混合单符号病灶/平行耦合线C↔k与相位/Lange，含9处底本勘误+6项判决）
-│   └── EM_pozar_ch08_filter_design.md    Pozar ch8：微波滤波器（周期结构/Bloch 阻抗与定 k 镜像截止 2 倍错位/插入损耗法 g 表实测校验/频率变换几何中心/阶数三式 2 倍虚高/Richard 变换与阶跃阻抗/耦合线 Z0e 开方勘误与腔体 Qe-k，含 5 处底本勘误 + 3 口径注记 + 6 项判决）
+│   ├── EM_pozar_ch08_filter_design.md    Pozar ch8：微波滤波器（周期结构/Bloch 阻抗与定 k 镜像截止 2 倍错位/插入损耗法 g 表实测校验/频率变换几何中心/阶数三式 2 倍虚高/Richard 变换与阶跃阻抗/耦合线 Z0e 开方勘误与腔体 Qe-k，含 5 处底本勘误 + 3 口径注记 + 6 项判决）
+│   └── EM_pozar_ch09_ferrite_devices.md  Pozar ch9：铁氧体器件（Polder 张量与圆极化本征模 μ±=1+ωm/(ω0∓ω)/有耗限幅 ∝1/α/法拉第旋转 45° 设计/共振隔离器衰减缺 1/√μ′/结式环行器 Bosma 条件实为 J1′ 首根 1.8412 而非 TM11 的 3.8317/YIG 三频率式分岔与相噪，含 5 处底本勘误 + 2 口径注记 + 6 项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -54,7 +55,8 @@ em_electromagnetics_course/
 │   ├── em_pozar_ch05_impedance_matching.py Pozar ch5：65 条断言（L型正解反解/单枝节d扫根/双枝节门槛g≤1+cot²θ+禁区圆/λ4带宽tan²θ*=2r−5+2/r/指数锥sinc闭式）+ 勘误5处数值证据 + 3 张配图
 │   ├── em_pozar_ch06_microwave_resonators.py Pozar ch6：66 条断言（RLC Q三式与BW/短路λ2与λ4与开路λ2导数法测Q/TE101场结构壁积分≡闭式2.7e-10与Q∝√s/圆腔Bessel 12格核验与TE011≡TM111/介质腔Itoh-Rudokas恒等与铁氧体μκ/耦合β与双口实测BW）+ 勘误5处数值证据 + 3 张配图
 │   ├── em_pozar_ch07_power_dividers_couplers.py Pozar ch7：103 条断言（判1 三端口定理与T型20 / 判2 Wilkinson 21 / 判3 支线耦合器14 / 判4 环形混合18 / 判5 耦合线18 / 判6 例题与det审计12）+ 勘误9处数值证据 + 3 张配图
-│   └── em_pozar_ch08_filter_design.py Pozar ch8：113 条断言（判1 周期结构与 Bloch 12 / 判2 定 k 镜像参数 14 / 判3 插入损耗法 22 / 判4 频率变换 14 / 判5 Richard+逆变器+阶跃阻抗 14 / 判6 耦合线与腔体 14）+ 勘误 5 处数值证据 + 3 张配图
+│   ├── em_pozar_ch08_filter_design.py Pozar ch8：113 条断言（判1 周期结构与 Bloch 12 / 判2 定 k 镜像参数 14 / 判3 插入损耗法 22 / 判4 频率变换 14 / 判5 Richard+逆变器+阶跃阻抗 14 / 判6 耦合线与腔体 14）+ 勘误 5 处数值证据 + 3 张配图
+│   └── em_pozar_ch09_ferrite_devices.py Pozar ch9：81 条断言（判1 Polder 张量与圆极化本征模 15 / 判2 法拉第旋转 9 / 判3 隔离器 10 / 判4 结式环行器 19 / 判5 移相器 9 / 判6 YIG 器件 19）+ 勘误 5 处数值证据 + 3 张配图
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -122,7 +124,10 @@ em_electromagnetics_course/
     ├── em_pozar_ch07_coupled_line.svg 平行耦合线 C(f) 与 11dB 门限两次穿越 → |ΔC|≤1dB 带宽 62.68%（0.687–1.313）；六族输出隔离对比（T/电阻 −6.02dB，其余机器精度）
     ├── em_pozar_ch08_prototype_orders.svg 原型查询：Butterworth N=2/3/4/6 与 Chebyshev 0.5dB N=3/5 阶梯实测 |S21| + 闭式圆点；右：阶数三式（Ωs/Ωc=2 处精确 5 阶 vs 底本 12.6 阶）
     ├── em_pozar_ch08_constantk_cutoff.svg 定 k 对称节 |A|=|1−ω²LC/2| 的名义/真截止错位 （1.414→2.000 GHz）+ 定 k 与 m=0.6 镜像阻抗（起伏 4.45%→1.14%）
-    └── em_pozar_ch08_coupled_z0e.svg 耦合线 Z0e/Z0o 平方根式 vs 线性式（3 dB：120.71 vs 291.42 Ω，2.4142 倍）+ J 单节式 vs N 节式（恒差 π/2）
+    ├── em_pozar_ch08_coupled_z0e.svg 耦合线 Z0e/Z0o 平方根式 vs 线性式（3 dB：120.71 vs 291.42 Ω，2.4142 倍）+ J 单节式 vs N 节式（恒差 π/2）
+    ├── em_pozar_ch09_polder_modes.svg 圆极化本征模 μ± vs ω/ω0（ω0 处 μ+→∞、μ−=1.2917 有限；两模差 452.4 倍）+ 有耗 |μ+| 峰高 292/58/12 ∝ 1/α
+    ├── em_pozar_ch09_circulator_bosma.svg J1′(x) 与 J1(x) 首根（1.841184 / 3.831706，比 2.0811）对照底本 TM110 标签错 + 环行器 |S| 热图（‖S−Sᵀ‖F=√6）
+    └── em_pozar_ch09_yig_tuning.svg YIG 三式分岔（3000 Oe：线性 8.40 / H_eff 6.77 / Kittel 10.57 GHz）+ 相噪 20.00 dB/dec 与底 −166.97 dBc/Hz
 ```
 
 ## 运行
@@ -151,6 +156,7 @@ python em_pozar_ch05_impedance_matching.py # Pozar ch5：含 65 处断言（L型
 python em_pozar_ch06_microwave_resonators.py # Pozar ch6：含 66 处断言（判1 RLC17/判2 传输线11/判3 矩形腔10/判4 圆腔9/判5 介质腔铁氧体12/判6 耦合7；脚本末段另出 3 张图）
 python em_pozar_ch07_power_dividers_couplers.py # Pozar ch7：含 103 处断言（判1 三端口定理与T型20/判2 Wilkinson21/判3 支线耦合器14/判4 环形混合18/判5 耦合线18/判6 例题与det审计12；脚本末段另出 3 张图）
 python em_pozar_ch08_filter_design.py # Pozar ch8：含 113 处断言（判1 周期结构与 Bloch12/判2 定 k 镜像参数14/判3 插入损耗法22/判4 频率变换14/判5 Richard+逆变器+阶跃阻抗14/判6 耦合线与腔体14；脚本末段另出 3 张图）
+python em_pozar_ch09_ferrite_devices.py # Pozar ch9：含 81 处断言（判1 Polder 张量15/判2 法拉第9/判3 隔离器10/判4 结式环行器19/判5 移相器9/判6 YIG19；脚本末段另出 3 张图）
 python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言（简并分裂2.236068+基变换1.3e-15+对角元残差λ|V12|、误差斜率2.002/3.001/2.001、瑞利商dF=-8.2e-10 vs dG=7.07、同心球xa0=2.7437072700+4组εr精确/一阶/底本对照+ρ³系数0.992-1.000、R_rad(λ/2)=73.080Ω+底本Z_in=-j188.37Ω、Pocklington Ω/m量纲+Z_s→0发散、膜片Δk_c=+13.1762 vs -0.0319（412.9×）、勘误①-⑧数值证据）
 ```
 
@@ -194,6 +200,7 @@ python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言�
 | 06 | 微波谐振器（RLC 品质因数/传输线谐振器/矩形与圆腔/介质腔/铁氧体/耦合） | ✅（2026-12-24，5 处底本勘误 + 6 项判决） |
 | 07 | 功分器、定向耦合器与滤波器（T型/电阻分器/Wilkinson/支线/环形混合/平行耦合线/Lange） | ✅（2026-12-25，9 处底本勘误 + 6 项判决） |
 | 08 | 微波滤波器（周期结构/镜像参数/插入损耗法/频率变换/Richard 变换/阶跃阻抗/耦合线与腔体） | ✅（2026-12-26，5 处底本勘误 + 3 口径注记 + 6 项判决） |
+| 09 | 铁氧体器件（Polder 张量/圆极化本征模/法拉第旋转/隔离器/结式环行器/移相器/YIG） | ✅（2026-12-27，5 处底本勘误 + 2 口径注记 + 6 项判决） |
 底本为 `study_notes/pozar/notes/pozarch05_impedance_matching.md`（4222 字符摘编体，无推导链），公式按待验命题处理；ch6 底本 `pozarch06_microwave_resonators.md`（11703 字符 / 16730 B，同为摘编体，其自带「量纲检查已通过」审计记录只保证量纲、不保证数值）。 ch7 底本 `pozarch07_power_dividers_couplers.md`（13654 B / 445 行，§7.1–§7.8 + Example 7.1–7.7 + 关键公式与检查表，同为摘编体；其自带「所有无耗 S 矩阵 det=1」审计记录被本轮判 6 以两路/三路 T 的 −1、Wilkinson 的 0 直接推翻）。 ch8 底本 `pozarch08_filter_design.md`（20538 B / 664 行，§8.1–§8.7 + 表 8.3/8.4 + 例题，同为摘编体；本轮以表值造阶梯、用电路直解核算，判 3 判出两张 g 表本身无误（Butterworth 逐点 rel ≤8e-16、Chebyshev ≤1.87e-4），病灶全在公式侧：阶数式、定 k 截止、J 逆变器与 Z0e 两式）。
 
 ## 质量标准（对齐 textbook-digitizer 审计）
