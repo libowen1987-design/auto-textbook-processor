@@ -32,7 +32,8 @@ em_electromagnetics_course/
 │   ├── EM_pozar_ch07_power_dividers_couplers.md Pozar ch7：功分器、定向耦合器与滤波器（三端口无损互易不可全匹配/T型与电阻分器/Wilkinson奇偶模与不等分K²及Z0K端口前提/支线耦合器/环形混合单符号病灶/平行耦合线C↔k与相位/Lange，含9处底本勘误+6项判决）
 │   ├── EM_pozar_ch08_filter_design.md    Pozar ch8：微波滤波器（周期结构/Bloch 阻抗与定 k 镜像截止 2 倍错位/插入损耗法 g 表实测校验/频率变换几何中心/阶数三式 2 倍虚高/Richard 变换与阶跃阻抗/耦合线 Z0e 开方勘误与腔体 Qe-k，含 5 处底本勘误 + 3 口径注记 + 6 项判决）
 │   ├── EM_pozar_ch09_ferrite_devices.md  Pozar ch9：铁氧体器件（Polder 张量与圆极化本征模 μ±=1+ωm/(ω0∓ω)/有耗限幅 ∝1/α/法拉第旋转 45° 设计/共振隔离器衰减缺 1/√μ′/结式环行器 Bosma 条件实为 J1′ 首根 1.8412 而非 TM11 的 3.8317/YIG 三频率式分岔与相噪，含 5 处底本勘误 + 2 口径注记 + 6 项判决）
-│   └── EM_pozar_ch10_microwave_amplifiers.md Pozar ch10：微波放大器设计（三增益波量直算互证/K-Δ⟺μ1&μ2 恒等价/稳定圆与 DEV_B 边缘危险区/单向化 U 界只对最大点成立/MAG-MSG 在 K=1 并合/等增益圆与 g_s 归一化倒置/恒定噪声圆与 Friis/§10.7.6 例题六个数字复算，含 6 处底本勘误 + 3 口径注记 + 6 项判决）
+│   ├── EM_pozar_ch10_microwave_amplifiers.md Pozar ch10：微波放大器设计（三增益波量直算互证/K-Δ⟺μ1&μ2 恒等价/稳定圆与 DEV_B 边缘危险区/单向化 U 界只对最大点成立/MAG-MSG 在 K=1 并合/等增益圆与 g_s 归一化倒置/恒定噪声圆与 Friis/§10.7.6 例题六个数字复算，含 6 处底本勘误 + 3 口径注记 + 6 项判决）
+│   └── EM_pozar_ch11_oscillators_mixers.md Pozar ch11：振荡器与混频器（Barkhausen 与起振暂态 α 符号/频率稳定度缺因子 2/两端口起振 ΓinΓS=1⟺ΓoutΓL=1 等价/负阻串联判据 vs 波量积判据在 |R|>Z0 失效/Colpitts 负阻量纲/OM≡0 与 OM=20lg|S11ΓT|/DR 的 Q0=1/tanδ/Leeson 相噪与 Q 加倍 −6.02dB/变容调谐 f∝1/√C/Bessel 精确变频 vs Taylor 小信号/IM3-IP3-SFDR 链/DSB−3.01dB 条件，含 6 处底本勘误 + 3 口径注记 + 6 项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -58,7 +59,8 @@ em_electromagnetics_course/
 │   ├── em_pozar_ch07_power_dividers_couplers.py Pozar ch7：103 条断言（判1 三端口定理与T型20 / 判2 Wilkinson 21 / 判3 支线耦合器14 / 判4 环形混合18 / 判5 耦合线18 / 判6 例题与det审计12）+ 勘误9处数值证据 + 3 张配图
 │   ├── em_pozar_ch08_filter_design.py Pozar ch8：113 条断言（判1 周期结构与 Bloch 12 / 判2 定 k 镜像参数 14 / 判3 插入损耗法 22 / 判4 频率变换 14 / 判5 Richard+逆变器+阶跃阻抗 14 / 判6 耦合线与腔体 14）+ 勘误 5 处数值证据 + 3 张配图
 │   ├── em_pozar_ch09_ferrite_devices.py Pozar ch9：81 条断言（判1 Polder 张量与圆极化本征模 15 / 判2 法拉第旋转 9 / 判3 隔离器 10 / 判4 结式环行器 19 / 判5 移相器 9 / 判6 YIG 器件 19）+ 勘误 5 处数值证据 + 3 张配图
-│   └── em_pozar_ch10_microwave_amplifiers.py Pozar ch10：81 条断言（判1 增益定义互证 14 / 判2 稳定性 12 / 判3 噪声 17 / 判4 单向化 8 / 判5 等增益圆 17 / 判6 例题复算与级联 13）+ 勘误 6 处数值证据 + 3 张配图
+│   ├── em_pozar_ch10_microwave_amplifiers.py Pozar ch10：81 条断言（判1 增益定义互证 14 / 判2 稳定性 12 / 判3 噪声 17 / 判4 单向化 8 / 判5 等增益圆 17 / 判6 例题复算与级联 13）+ 勘误 6 处数值证据 + 3 张配图
+│   └── em_pozar_ch11_oscillators_mixers.py Pozar ch11：85 条断言（判1 反馈模型与起振 13 / 判2 两端口振荡条件 17 / 判3 负阻振荡器 15 / 判4 介质谐振振荡器与相噪 17 / 判5 混频器 12 / 判6 互调与动态范围 11）+ 勘误 6 处数值证据 + 3 张配图
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -132,7 +134,10 @@ em_electromagnetics_course/
     ├── em_pozar_ch09_yig_tuning.svg YIG 三式分岔（3000 Oe：线性 8.40 / H_eff 6.77 / Kittel 10.57 GHz）+ 相噪 20.00 dB/dec 与底 −166.97 dBc/Hz
     ├── em_pozar_ch10_stability_circles.svg 稳定圆：例题器件圆整体在单位圆外（C_L=3.1807, r_L=1.9686）+ DEV_B 有条件稳定（K=0.9160，粉色 |Γ_in|>1 区）
     ├── em_pozar_ch10_gain_circles.svg 等 G_A 圆族（10/11/12 dB）+ Γ_opt 与 S11* + MAG 随 K 退化（K→1 落到 MSG=137.5）
-    └── em_pozar_ch10_noise.svg 恒定噪声圆族（1.10/1.20/1.50/2.00 dB）+ 例题点 Γ_S=0.60∠115°（实测 NF 1.1092 dB）+ Friis 级联 NF 随首级增益
+    ├── em_pozar_ch10_noise.svg 恒定噪声圆族（1.10/1.20/1.50/2.00 dB）+ 例题点 Γ_S=0.60∠115°（实测 NF 1.1092 dB）+ Friis 级联 NF 随首级增益
+    ├── em_pozar_ch11_startup_transient.svg 起振暂态：底本 α=(1−|T|)/τ 给衰减 0.8187 vs 修正 (|T|−1)/τ 给增长 1.2214（τ 后包络对照）
+    ├── em_pozar_ch11_leeson_phase_noise.svg Leeson 相噪：VCO vs DRO（F=2,f0=10GHz,QL=2500），拐点 f0/2QL=2e6 Hz，Q 加倍整体 −6.0206 dB
+    └── em_pozar_ch11_ip3_sfdr.svg 输出功率与 IM3 渐近线交于 IIP3=10 dBm + SFDR=77.3333 dB（Nfloor=−106 dBm）
 ```
 
 ## 运行
@@ -163,6 +168,7 @@ python em_pozar_ch07_power_dividers_couplers.py # Pozar ch7：含 103 处断言�
 python em_pozar_ch08_filter_design.py # Pozar ch8：含 113 处断言（判1 周期结构与 Bloch12/判2 定 k 镜像参数14/判3 插入损耗法22/判4 频率变换14/判5 Richard+逆变器+阶跃阻抗14/判6 耦合线与腔体14；脚本末段另出 3 张图）
 python em_pozar_ch09_ferrite_devices.py # Pozar ch9：含 81 处断言（判1 Polder 张量15/判2 法拉第9/判3 隔离器10/判4 结式环行器19/判5 移相器9/判6 YIG19；脚本末段另出 3 张图）
 python em_pozar_ch10_microwave_amplifiers.py # Pozar ch10：含 81 处断言（判1 三增益定义互证14/判2 稳定性12/判3 噪声17/判4 单向化8/判5 等增益圆17/判6 例题复算与级联13；脚本末段另出 3 张图）
+python em_pozar_ch11_oscillators_mixers.py # Pozar ch11：含 85 处断言（判1 反馈模型与起振13/判2 两端口振荡条件17/判3 负阻振荡器15/判4 介质谐振振荡器与相噪17/判5 混频器12/判6 互调与动态范围11；脚本末段另出 3 张图）
 python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言（简并分裂2.236068+基变换1.3e-15+对角元残差λ|V12|、误差斜率2.002/3.001/2.001、瑞利商dF=-8.2e-10 vs dG=7.07、同心球xa0=2.7437072700+4组εr精确/一阶/底本对照+ρ³系数0.992-1.000、R_rad(λ/2)=73.080Ω+底本Z_in=-j188.37Ω、Pocklington Ω/m量纲+Z_s→0发散、膜片Δk_c=+13.1762 vs -0.0319（412.9×）、勘误①-⑧数值证据）
 ```
 
@@ -208,7 +214,8 @@ python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言�
 | 08 | 微波滤波器（周期结构/镜像参数/插入损耗法/频率变换/Richard 变换/阶跃阻抗/耦合线与腔体） | ✅（2026-12-26，5 处底本勘误 + 3 口径注记 + 6 项判决） |
 | 09 | 铁氧体器件（Polder 张量/圆极化本征模/法拉第旋转/隔离器/结式环行器/移相器/YIG） | ✅（2026-12-27，5 处底本勘误 + 2 口径注记 + 6 项判决） |
 | 10 | 微波放大器设计（稳定性 K-Δ 与 μ/稳定圆/三增益与单向化 U/MAG-MSG/等增益圆与共轭匹配 B1-C1/宽带与多级/噪声系数与恒定噪声圆/Friis） | ✅（2026-12-28，6 处底本勘误 + 3 口径注记 + 6 项判决） |
-底本为 `study_notes/pozar/notes/pozarch05_impedance_matching.md`（4222 字符摘编体，无推导链），公式按待验命题处理；ch6 底本 `pozarch06_microwave_resonators.md`（11703 字符 / 16730 B，同为摘编体，其自带「量纲检查已通过」审计记录只保证量纲、不保证数值）。 ch7 底本 `pozarch07_power_dividers_couplers.md`（13654 B / 445 行，§7.1–§7.8 + Example 7.1–7.7 + 关键公式与检查表，同为摘编体；其自带「所有无耗 S 矩阵 det=1」审计记录被本轮判 6 以两路/三路 T 的 −1、Wilkinson 的 0 直接推翻）。 ch8 底本 `pozarch08_filter_design.md`（20538 B / 664 行，§8.1–§8.7 + 表 8.3/8.4 + 例题，同为摘编体；本轮以表值造阶梯、用电路直解核算，判 3 判出两张 g 表本身无误（Butterworth 逐点 rel ≤8e-16、Chebyshev ≤1.87e-4），病灶全在公式侧：阶数式、定 k 截止、J 逆变器与 Z0e 两式）。 ch9 底本 `pozarch09_ferrite_devices.md`（19025 B / 564 行，§9.1–§9.6 + 量纲检查总表 10 条全标 ✅，但该表只查符号量纲、漏掉系数错 79.59 倍；本轮以张量代数恒等式与贝塞尔根为判据）。 ch10 底本 `pozarch10_microwave_amplifiers.md`（23925 B / 791 行，§10.1–§10.7.10，是全书唯一含完整推导的一章（§10.7.3 的 Y→Γ 四步）；本轮改走「波量直算 P_avs/P_in/P_L/P_avn」来互证三条增益闭式，例题 §10.7.6 的 K、|Δ|、NF、G_A、G_T 六个数字全部与所给 S 参数不闭合，已列为勘误 1–3）。
+| 11 | 振荡器与混频器（反馈模型 Barkhausen 与起振/两端口振荡条件/负阻振荡器与 Colpitts/介质谐振振荡器与 Leeson 相噪/变容调谐/二极管混频 Bessel 精确解/IM3-IP3-SFDR） | ✅（2026-12-29，6 处底本勘误 + 3 口径注记 + 6 项判决） |
+底本为 `study_notes/pozar/notes/pozarch05_impedance_matching.md`（4222 字符摘编体，无推导链），公式按待验命题处理；ch6 底本 `pozarch06_microwave_resonators.md`（11703 字符 / 16730 B，同为摘编体，其自带「量纲检查已通过」审计记录只保证量纲、不保证数值）。 ch7 底本 `pozarch07_power_dividers_couplers.md`（13654 B / 445 行，§7.1–§7.8 + Example 7.1–7.7 + 关键公式与检查表，同为摘编体；其自带「所有无耗 S 矩阵 det=1」审计记录被本轮判 6 以两路/三路 T 的 −1、Wilkinson 的 0 直接推翻）。 ch8 底本 `pozarch08_filter_design.md`（20538 B / 664 行，§8.1–§8.7 + 表 8.3/8.4 + 例题，同为摘编体；本轮以表值造阶梯、用电路直解核算，判 3 判出两张 g 表本身无误（Butterworth 逐点 rel ≤8e-16、Chebyshev ≤1.87e-4），病灶全在公式侧：阶数式、定 k 截止、J 逆变器与 Z0e 两式）。 ch9 底本 `pozarch09_ferrite_devices.md`（19025 B / 564 行，§9.1–§9.6 + 量纲检查总表 10 条全标 ✅，但该表只查符号量纲、漏掉系数错 79.59 倍；本轮以张量代数恒等式与贝塞尔根为判据）。 ch10 底本 `pozarch10_microwave_amplifiers.md`（23925 B / 791 行，§10.1–§10.7.10，是全书唯一含完整推导的一章（§10.7.3 的 Y→Γ 四步）；本轮改走「波量直算 P_avs/P_in/P_L/P_avn」来互证三条增益闭式，例题 §10.7.6 的 K、|Δ|、NF、G_A、G_T 六个数字全部与所给 S 参数不闭合，已列为勘误 1–3）。 ch11 底本 `pozarch11_oscillators_mixers.md`（14191 B / 546 行，§11.1–§11.6 + 30 条编号公式，摘编体；本轮以 ABCD 链、群时延 τg=2Q/ω0、scipy Bessel i0/i1、时域 FFT（可通约频点消泄漏）等独立路径互证，判出起振 α 符号、稳定度缺因子 2、OM≡0、Colpitts 负阻量纲错 10^11 倍、Q0 与 tanδ 倒置、IM3 频率算术错 6 处勘误）。
 
 ## 质量标准（对齐 textbook-digitizer 审计）
 
