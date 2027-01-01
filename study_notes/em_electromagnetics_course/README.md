@@ -35,7 +35,8 @@ em_electromagnetics_course/
 │   ├── EM_pozar_ch10_microwave_amplifiers.md Pozar ch10：微波放大器设计（三增益波量直算互证/K-Δ⟺μ1&μ2 恒等价/稳定圆与 DEV_B 边缘危险区/单向化 U 界只对最大点成立/MAG-MSG 在 K=1 并合/等增益圆与 g_s 归一化倒置/恒定噪声圆与 Friis/§10.7.6 例题六个数字复算，含 6 处底本勘误 + 3 口径注记 + 6 项判决）
 │   ├── EM_pozar_ch11_oscillators_mixers.md Pozar ch11：振荡器与混频器（Barkhausen 与起振暂态 α 符号/频率稳定度缺因子 2/两端口起振 ΓinΓS=1⟺ΓoutΓL=1 等价/负阻串联判据 vs 波量积判据在 |R|>Z0 失效/Colpitts 负阻量纲/OM≡0 与 OM=20lg|S11ΓT|/DR 的 Q0=1/tanδ/Leeson 相噪与 Q 加倍 −6.02dB/变容调谐 f∝1/√C/Bessel 精确变频 vs Taylor 小信号/IM3-IP3-SFDR 链/DSB−3.01dB 条件，含 6 处底本勘误 + 3 口径注记 + 6 项判决）
 │   ├── EM_pozar_ch12_microwave_systems.md Pozar ch12：微波系统概论（4e 第14章，天线 G/T 与 T_sys/Friis 链路预算与 Eb/N0/BPSK-QPSK-M-QAM 误码率/雷达方程 R∝P^{1/4} 与积分式量纲/辐射计 ΔT 与 NEP 量纲/大气与雨衰 ITU-R P.838 两版本对照/两射线 Γ=−1 才 1/R⁴/等离子体频率系数 8.9787√n_e/微波加热与 SAR，含 6 处底本勘误 + 3 口径注记 + 6 项判决）
-│   └── EM_pozar_ch13_noise_nonlinear.md Pozar ch13：噪声与非线性失真（4e 第10章，热噪声 kTB 与可用功率/F↔Te 与 Friis 级联/二端口噪声参数 Y⟺Γ 与等噪声圆/幂级数 1dB 压缩与谐波/双音互调 IM2-IM3 与 IIP3/级联 IIP3 与交调/DR-SFDR-ADC，含 3 处底本勘误 + 3 口径注记 + 6 项判决）
+│   ├── EM_pozar_ch13_noise_nonlinear.md Pozar ch13：噪声与非线性失真（4e 第10章，热噪声 kTB 与可用功率/F↔Te 与 Friis 级联/二端口噪声参数 Y⟺Γ 与等噪声圆/幂级数 1dB 压缩与谐波/双音互调 IM2-IM3 与 IIP3/级联 IIP3 与交调/DR-SFDR-ADC，含 3 处底本勘误 + 3 口径注记 + 6 项判决）
+│   └── EM_pozar_ch14_active_rf_devices.md Pozar ch14：有源射频与微波器件（pn 结 I-V 与结电阻 rj/变容管 Cj 调谐 √10/MESFET fT 与 Cgd 修正/放大器 S 参数 K-|Δ| 与同时共轭匹配/功放 A/B/C/E/F 效率（类C极限勘误）/Barkhausen 与反射振荡/Leeson 相噪/混频 FFT 与无源混频 F=Lc 级联恒等，含 1 处底本勘误 + 4 口径注记 + 6 项判决）
 ├── code/              # 验证代码（每轮对应，已运行验证）
 │   ├── em_paul_ch0102_limits.py
 │   ├── em_paul_ch03_spectra.py
@@ -64,7 +65,8 @@ em_electromagnetics_course/
 │   ├── em_pozar_ch10_microwave_amplifiers.py Pozar ch10：81 条断言（判1 增益定义互证 14 / 判2 稳定性 12 / 判3 噪声 17 / 判4 单向化 8 / 判5 等增益圆 17 / 判6 例题复算与级联 13）+ 勘误 6 处数值证据 + 3 张配图
 │   ├── em_pozar_ch11_oscillators_mixers.py Pozar ch11：85 条断言（判1 反馈模型与起振 13 / 判2 两端口振荡条件 17 / 判3 负阻振荡器 15 / 判4 介质谐振振荡器与相噪 17 / 判5 混频器 12 / 判6 互调与动态范围 11）+ 勘误 6 处数值证据 + 3 张配图
 │   ├── em_pozar_ch12_microwave_systems.py Pozar ch12：81 条断言（判1 天线与G/T 12 / 判2 通信链路与BER 16 / 判3 雷达 14 / 判4 辐射计 10 / 判5 传播 17 / 判6 应用 12）+ 勘误 6 处数值证据 + 3 张配图
-│   └── em_pozar_ch13_noise_nonlinear.py Pozar ch13：81 条断言（判1 热噪声与噪声温度 12 / 判2 级联与系统 14 / 判3 二端口噪声参数 12 / 判4 幂级数压缩与谐波 14 / 判5 双音互调与截点 17 / 判6 动态范围 12）+ 勘误 3 处数值证据 + 3 张配图
+│   ├── em_pozar_ch13_noise_nonlinear.py Pozar ch13：81 条断言（判1 热噪声与噪声温度 12 / 判2 级联与系统 14 / 判3 二端口噪声参数 12 / 判4 幂级数压缩与谐波 14 / 判5 双音互调与截点 17 / 判6 动态范围 12）+ 勘误 3 处数值证据 + 3 张配图
+│   └── em_pozar_ch14_active_rf_devices.py Pozar ch14：72 条断言（判1 二极管 12 / 判2 晶体管 10 / 判3 放大器S参数 14 / 判4 功放类别 12 / 判5 振荡器 12 / 判6 混频器 12）+ 勘误 1 处数值证据 + 3 张配图
 └── figures/           # 代码生成的 SVG 图表（运行代码亦可再生成）
     ├── em_paul_ch0102_limits.svg   FCC/CISPR 22 传导+辐射限值叠加
     ├── em_paul_ch0102_lisn.svg     LISN 简化源阻抗-频率特性
@@ -147,7 +149,10 @@ em_electromagnetics_course/
     ├── em_pozar_ch12_rain_plasma.svg 左：雨衰 γ_R(f,R) 底本表 vs ITU-R P.838-0/-3（30 GHz k_H −10.7%/−30.5%）；右：等离子体频率 8.9787√n_e vs 底本错线（~10⁵ 倍）
     ├── em_pozar_ch13_friis_noise_circles.svg 左：Friis 级联 F_total 随首级增益三族 + 勘误E1（正确 2.04 dB vs 底本「F₁+0.25」=1.75 dB）；右：Smith 圆图等噪声圆族（Fmin=0.5 dB，Rn=8 Ω）
     ├── em_pozar_ch13_compression_im3.svg 左：基波压缩曲线与三阶截点外推（P1dB 与 IIP3=P1dB+9.64 dB）；右：双音输出谱 FFT 实测 + 勘误E2（IM2=a₂V0² vs 底本 a₂V0²/2 错2倍）
-    └── em_pozar_ch13_sfdr_crossmod.svg 左：SFDR=(2/3)(IIP3−Pn) 随带宽变化（IIP3=10 dBm，F=3dB/B=1MHz 算例 80.65 dB）；右：交调深度 ∝V₂² 与勘误E3 系数对比
+    ├── em_pozar_ch13_sfdr_crossmod.svg 左：SFDR=(2/3)(IIP3−Pn) 随带宽变化（IIP3=10 dBm，F=3dB/B=1MHz 算例 80.65 dB）；右：交调深度 ∝V₂² 与勘误E3 系数对比
+    ├── em_pozar_ch14_pa_efficiency.svg 左：η(导通角) 真实曲线（A 50%→B 78.54%→θ→0 趋 100%）+ 勘误E1（底本「η≤90%」虚线）；右：类 A/B/C 电流脉冲波形
+    ├── em_pozar_ch14_diode_iv_cj.svg 左：pn 结半对数 I-V 与 rj=2.152 Ω 切线（V_D=0.6V，I_D=12.01mA）；右：变容管 Cj(V_R) 曲线与 Cj(3V_bi)=Cj0/2、Cj(9V_bi)=Cj0/√10 标记
+    └── em_pozar_ch14_leeson_mixer.svg 左：Leeson 相噪 L(Δf)（Q=2500/625，转角 f0/2Q=2 MHz，本底 FkT/P0=−180.97 dBc/Hz）；右：混频输出 FFT 谱（差频 110 Hz / 和频 1890 Hz 峰 = V_RF·V_LO/2=−46.0 dB）
 ```
 
 ## 运行
@@ -181,6 +186,7 @@ python em_pozar_ch10_microwave_amplifiers.py # Pozar ch10：含 81 处断言（�
 python em_pozar_ch11_oscillators_mixers.py # Pozar ch11：含 85 处断言（判1 反馈模型与起振13/判2 两端口振荡条件17/判3 负阻振荡器15/判4 介质谐振振荡器与相噪17/判5 混频器12/判6 互调与动态范围11；脚本末段另出 3 张图）
 python em_pozar_ch12_microwave_systems.py # Pozar ch12：含 81 处断言（判1 天线与G/T12/判2 通信链路与BER16/判3 雷达14/判4 辐射计10/判5 传播17/判6 应用12；脚本末段另出 3 张图）
 python em_pozar_ch13_noise_nonlinear.py # Pozar ch13：含 81 处断言（判1 热噪声与噪声温度12/判2 级联与系统14/判3 二端口噪声参数12/判4 幂级数压缩与谐波14/判5 双音互调与截点17/判6 动态范围12；脚本末段另出 3 张图）
+python em_pozar_ch14_active_rf_devices.py # Pozar ch14：含 72 处断言（判1 二极管12/判2 晶体管10/判3 放大器S参数14/判4 功放类别12/判5 振荡器12/判6 混频器12；脚本末段另出 3 张图）
 python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言（简并分裂2.236068+基变换1.3e-15+对角元残差λ|V12|、误差斜率2.002/3.001/2.001、瑞利商dF=-8.2e-10 vs dG=7.07、同心球xa0=2.7437072700+4组εr精确/一阶/底本对照+ρ³系数0.992-1.000、R_rad(λ/2)=73.080Ω+底本Z_in=-j188.37Ω、Pocklington Ω/m量纲+Z_s→0发散、膜片Δk_c=+13.1762 vs -0.0319（412.9×）、勘误①-⑧数值证据）
 ```
 
@@ -229,7 +235,8 @@ python em_harrington_ch07_perturbational.py # Harrington ch7：含 46 处断言�
 | 11 | 振荡器与混频器（反馈模型 Barkhausen 与起振/两端口振荡条件/负阻振荡器与 Colpitts/介质谐振振荡器与 Leeson 相噪/变容调谐/二极管混频 Bessel 精确解/IM3-IP3-SFDR） | ✅（2026-12-29，6 处底本勘误 + 3 口径注记 + 6 项判决） |
 | 12 | 微波系统概论（4e 第14章：天线与 G/T/无线通信链路预算与误码率/雷达方程与脉冲多普勒/辐射计/大气雨衰两射线电离层传播/微波加热输能生物效应） | ✅（2026-12-30，6 处底本勘误 + 3 口径注记 + 6 项判决） |
 | 13 | 噪声与非线性失真（4e 第10章：热噪声与噪声温度/Friis 级联与噪声量度/二端口噪声参数与等噪声圆/幂级数压缩谐波/双音互调与 IIP3/级联 IIP3 与交调/DR 与 SFDR 与 ADC） | ✅（2026-12-31，3 处底本勘误 + 3 口径注记 + 6 项判决） |
-底本为 `study_notes/pozar/notes/pozarch05_impedance_matching.md`（4222 字符摘编体，无推导链），公式按待验命题处理；ch6 底本 `pozarch06_microwave_resonators.md`（11703 字符 / 16730 B，同为摘编体，其自带「量纲检查已通过」审计记录只保证量纲、不保证数值）。 ch7 底本 `pozarch07_power_dividers_couplers.md`（13654 B / 445 行，§7.1–§7.8 + Example 7.1–7.7 + 关键公式与检查表，同为摘编体；其自带「所有无耗 S 矩阵 det=1」审计记录被本轮判 6 以两路/三路 T 的 −1、Wilkinson 的 0 直接推翻）。 ch8 底本 `pozarch08_filter_design.md`（20538 B / 664 行，§8.1–§8.7 + 表 8.3/8.4 + 例题，同为摘编体；本轮以表值造阶梯、用电路直解核算，判 3 判出两张 g 表本身无误（Butterworth 逐点 rel ≤8e-16、Chebyshev ≤1.87e-4），病灶全在公式侧：阶数式、定 k 截止、J 逆变器与 Z0e 两式）。 ch9 底本 `pozarch09_ferrite_devices.md`（19025 B / 564 行，§9.1–§9.6 + 量纲检查总表 10 条全标 ✅，但该表只查符号量纲、漏掉系数错 79.59 倍；本轮以张量代数恒等式与贝塞尔根为判据）。 ch10 底本 `pozarch10_microwave_amplifiers.md`（23925 B / 791 行，§10.1–§10.7.10，是全书唯一含完整推导的一章（§10.7.3 的 Y→Γ 四步）；本轮改走「波量直算 P_avs/P_in/P_L/P_avn」来互证三条增益闭式，例题 §10.7.6 的 K、|Δ|、NF、G_A、G_T 六个数字全部与所给 S 参数不闭合，已列为勘误 1–3）。 ch11 底本 `pozarch11_oscillators_mixers.md`（14191 B / 546 行，§11.1–§11.6 + 30 条编号公式，摘编体；本轮以 ABCD 链、群时延 τg=2Q/ω0、scipy Bessel i0/i1、时域 FFT（可通约频点消泄漏）等独立路径互证，判出起振 α 符号、稳定度缺因子 2、OM≡0、Colpitts 负阻量纲错 10^11 倍、Q0 与 tanδ 倒置、IM3 频率算术错 6 处勘误）。 ch12 底本 `pozarch12_microwave_systems.md`（12735 B / 395 行，对应 4e 第 14 章 "Introduction to Microwave Systems"，§14.1–§14.6 + Key Formulas 表，摘编体；本轮以数值积分/erfc 精确值/brentq 反解/ITU-R P.838-0 与 P.838-3 原文两版本对照为独立判据，判出 M-QAM 缺 log₂M（50.25 倍）、等离子体频率系数差 ~10⁵、雷达积分式量纲缺 f_r、NEP 量纲 J 非 W/√Hz、QPSK 式 2 倍于自述口径、雨衰表 30 GHz 行两版本都对不上共 6 处勘误，另记两射线 1/R⁴ 需 Γ=−1、雨衰频率标度 1.162–2.049、大气峰值按 ITU-R P.676 口径采信 3 条口径注记）。 ch13 底本 `pozarch13_noise_nonlinear.md`（14220 B / 379 行，对应 4e 第 10 章 "Noise & Nonlinear Distortion"，§10.1–§10.3 + Key Formulas 表，摘编体；本轮以解析泰勒展开对可通约频点时域 FFT（N=2^16、Δf=1 Hz 消泄漏）、Y 参数形式对 Γ 参数形式 200 点网格、dB 域对线性域双口径为独立判据，判出 §10.1.3 例题「F_total≈F1+0.25 dB」双口径均不符（正确 2.0435 dB）、§10.2.4 双音 IM2 系数缺因子 2（FFT 实测 a2V0² 非 a2V0²/2）、§10.2.7 交调系数缺因子 2（3a3/(2a1) 非 3a3/(4a1)）共 3 处勘误，另记量子极限 hf/kT=0.0497、典型值表整体上舍入、ADC 每 bit 6.0206 dB 取整共 3 条口径注记）。
+| 14 | 有源射频与微波器件（pn 结与变容管/MESFET-BJT-HBT 与 fT/放大器 S 参数与稳定与同时共轭匹配/功放 A/B/C/E/F 类效率/振荡器 Barkhausen 与 Leeson 相噪/混频器与变频损耗） | ✅（2027-01-01，1 处底本勘误 + 4 口径注记 + 6 项判决） |
+底本为 `study_notes/pozar/notes/pozarch05_impedance_matching.md`（4222 字符摘编体，无推导链），公式按待验命题处理；ch6 底本 `pozarch06_microwave_resonators.md`（11703 字符 / 16730 B，同为摘编体，其自带「量纲检查已通过」审计记录只保证量纲、不保证数值）。 ch7 底本 `pozarch07_power_dividers_couplers.md`（13654 B / 445 行，§7.1–§7.8 + Example 7.1–7.7 + 关键公式与检查表，同为摘编体；其自带「所有无耗 S 矩阵 det=1」审计记录被本轮判 6 以两路/三路 T 的 −1、Wilkinson 的 0 直接推翻）。 ch8 底本 `pozarch08_filter_design.md`（20538 B / 664 行，§8.1–§8.7 + 表 8.3/8.4 + 例题，同为摘编体；本轮以表值造阶梯、用电路直解核算，判 3 判出两张 g 表本身无误（Butterworth 逐点 rel ≤8e-16、Chebyshev ≤1.87e-4），病灶全在公式侧：阶数式、定 k 截止、J 逆变器与 Z0e 两式）。 ch9 底本 `pozarch09_ferrite_devices.md`（19025 B / 564 行，§9.1–§9.6 + 量纲检查总表 10 条全标 ✅，但该表只查符号量纲、漏掉系数错 79.59 倍；本轮以张量代数恒等式与贝塞尔根为判据）。 ch10 底本 `pozarch10_microwave_amplifiers.md`（23925 B / 791 行，§10.1–§10.7.10，是全书唯一含完整推导的一章（§10.7.3 的 Y→Γ 四步）；本轮改走「波量直算 P_avs/P_in/P_L/P_avn」来互证三条增益闭式，例题 §10.7.6 的 K、|Δ|、NF、G_A、G_T 六个数字全部与所给 S 参数不闭合，已列为勘误 1–3）。 ch11 底本 `pozarch11_oscillators_mixers.md`（14191 B / 546 行，§11.1–§11.6 + 30 条编号公式，摘编体；本轮以 ABCD 链、群时延 τg=2Q/ω0、scipy Bessel i0/i1、时域 FFT（可通约频点消泄漏）等独立路径互证，判出起振 α 符号、稳定度缺因子 2、OM≡0、Colpitts 负阻量纲错 10^11 倍、Q0 与 tanδ 倒置、IM3 频率算术错 6 处勘误）。 ch12 底本 `pozarch12_microwave_systems.md`（12735 B / 395 行，对应 4e 第 14 章 "Introduction to Microwave Systems"，§14.1–§14.6 + Key Formulas 表，摘编体；本轮以数值积分/erfc 精确值/brentq 反解/ITU-R P.838-0 与 P.838-3 原文两版本对照为独立判据，判出 M-QAM 缺 log₂M（50.25 倍）、等离子体频率系数差 ~10⁵、雷达积分式量纲缺 f_r、NEP 量纲 J 非 W/√Hz、QPSK 式 2 倍于自述口径、雨衰表 30 GHz 行两版本都对不上共 6 处勘误，另记两射线 1/R⁴ 需 Γ=−1、雨衰频率标度 1.162–2.049、大气峰值按 ITU-R P.676 口径采信 3 条口径注记）。 ch13 底本 `pozarch13_noise_nonlinear.md`（14220 B / 379 行，对应 4e 第 10 章 "Noise & Nonlinear Distortion"，§10.1–§10.3 + Key Formulas 表，摘编体；本轮以解析泰勒展开对可通约频点时域 FFT（N=2^16、Δf=1 Hz 消泄漏）、Y 参数形式对 Γ 参数形式 200 点网格、dB 域对线性域双口径为独立判据，判出 §10.1.3 例题「F_total≈F1+0.25 dB」双口径均不符（正确 2.0435 dB）、§10.2.4 双音 IM2 系数缺因子 2（FFT 实测 a2V0² 非 a2V0²/2）、§10.2.7 交调系数缺因子 2（3a3/(2a1) 非 3a3/(4a1)）共 3 处勘误，另记量子极限 hf/kT=0.0497、典型值表整体上舍入、ADC 每 bit 6.0206 dB 取整共 3 条口径注记）。 ch14 底本 `pozarch14_active_rf_devices.md`（7945 B / 190 行，对应 4e 第 14 章 "Active RF and Microwave Devices"，§14.1–§14.5，双语浓缩摘编体；本轮以 pn 结指数 I-V 中心差分、类 C 电流脉冲解析式、2000 负载网格 + 4000 随机匹配点扫描、可通约频点时域 FFT 为独立判据，判出 §14.3「Class C: η ≤ 90% for conduction angle → 0」方向写反 1 处勘误（实际 θ→0 时 η→100%，η=90% 出现在导通角 118.01°），另记 V_T 取整 25.852→26 mV、f_T 近似忽略 C_gd（偏差 5.0%）、f_T 典型值为文献移动值、类 A 50% 需变压器耦合（电阻负载仅 25%）共 4 条口径注记）。
 
 ## 质量标准（对齐 textbook-digitizer 审计）
 
